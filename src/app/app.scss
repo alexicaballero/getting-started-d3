@@ -1,0 +1,91 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #334155;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 100dvh;
+  background: #fcfcfd;
+}
+
+.sidebar {
+  padding: 1.25rem 0.9rem;
+  border-right: 1px solid #eceff3;
+  background: #fafbfc;
+}
+
+.brand {
+  margin-bottom: 1rem;
+  padding: 0.35rem 0.55rem;
+  font-size: 0.9rem;
+  font-weight: bolder;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.sidebar a {
+  display: block;
+  padding: 0.5rem 0.55rem;
+  border-radius: 0.45rem;
+  color: #64748b;
+  text-decoration: none;
+  font-size: 0.93rem;
+  font-weight: 500;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.sidebar a:hover {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.sidebar a.active {
+  background: #eef2f6;
+  color: #1e293b;
+}
+
+.content {
+  padding: 1.25rem;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .sidebar {
+    border-right: 0;
+    border-bottom: 1px solid #eceff3;
+    padding: 0.85rem;
+  }
+
+  .brand {
+    margin-bottom: 0.5rem;
+  }
+
+  .sidebar ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}

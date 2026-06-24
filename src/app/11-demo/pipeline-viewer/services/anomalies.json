@@ -1,0 +1,8002 @@
+[
+  {
+    "id": "anomaly-1",
+    "distance": 125.5095,
+    "length": 0.1644,
+    "angle": 187.0094,
+    "angleSpan": 1.3493,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-2",
+    "distance": 512.9056,
+    "length": 0.4066,
+    "angle": 61.2086,
+    "angleSpan": 2.989,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-3",
+    "distance": 505.5878,
+    "length": 0.3831,
+    "angle": 114.2221,
+    "angleSpan": 4.2757,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-4",
+    "distance": 35.3176,
+    "length": 0.1141,
+    "angle": 288.4838,
+    "angleSpan": 2.4658,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-5",
+    "distance": 90.1085,
+    "length": 0.2387,
+    "angle": 252.1838,
+    "angleSpan": 4.3263,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-6",
+    "distance": 711.1129,
+    "length": 0.2094,
+    "angle": 52.9876,
+    "angleSpan": 3.9813,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-7",
+    "distance": 186.365,
+    "length": 0.1708,
+    "angle": 14.7092,
+    "angleSpan": 3.9472,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-8",
+    "distance": 3.9546,
+    "length": 0.2597,
+    "angle": 188.3654,
+    "angleSpan": 4.0631,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-9",
+    "distance": 149.1075,
+    "length": 0.4583,
+    "angle": 9.3647,
+    "angleSpan": 1.1407,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-10",
+    "distance": 115.1671,
+    "length": 0.488,
+    "angle": 88.3266,
+    "angleSpan": 1.9056,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-11",
+    "distance": 143.6413,
+    "length": 0.2455,
+    "angle": 15.7153,
+    "angleSpan": 1.6861,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-12",
+    "distance": 420.3425,
+    "length": 0.2626,
+    "angle": 253.34,
+    "angleSpan": 3.7449,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-13",
+    "distance": 365.1507,
+    "length": 0.248,
+    "angle": 95.9785,
+    "angleSpan": 3.6643,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-14",
+    "distance": 464.059,
+    "length": 0.4408,
+    "angle": 4.3124,
+    "angleSpan": 2.9163,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-15",
+    "distance": 499.5721,
+    "length": 0.2815,
+    "angle": 3.1727,
+    "angleSpan": 2.9849,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-16",
+    "distance": 63.7724,
+    "length": 0.3949,
+    "angle": 234.8193,
+    "angleSpan": 3.8815,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-17",
+    "distance": 461.1512,
+    "length": 0.3601,
+    "angle": 131.6065,
+    "angleSpan": 4.9704,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-18",
+    "distance": 141.8781,
+    "length": 0.1079,
+    "angle": 155.3994,
+    "angleSpan": 1.5964,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-19",
+    "distance": 297.3553,
+    "length": 0.4557,
+    "angle": 322.4339,
+    "angleSpan": 2.1227,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-20",
+    "distance": 881.6135,
+    "length": 0.2594,
+    "angle": 343.6393,
+    "angleSpan": 2.0106,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-21",
+    "distance": 103.1352,
+    "length": 0.1548,
+    "angle": 161.6617,
+    "angleSpan": 3.9282,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-22",
+    "distance": 134.6828,
+    "length": 0.1638,
+    "angle": 77.1338,
+    "angleSpan": 4.0264,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-23",
+    "distance": 766.18,
+    "length": 0.1034,
+    "angle": 235.2936,
+    "angleSpan": 4.0427,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-24",
+    "distance": 989.7929,
+    "length": 0.2029,
+    "angle": 230.4151,
+    "angleSpan": 1.8171,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-25",
+    "distance": 27.1418,
+    "length": 0.3427,
+    "angle": 77.0518,
+    "angleSpan": 3.1774,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-26",
+    "distance": 592.3304,
+    "length": 0.4365,
+    "angle": 150.7536,
+    "angleSpan": 2.5273,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-27",
+    "distance": 106.0839,
+    "length": 0.2129,
+    "angle": 114.9988,
+    "angleSpan": 1.483,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-28",
+    "distance": 9.0416,
+    "length": 0.3115,
+    "angle": 14.7954,
+    "angleSpan": 4.7261,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-29",
+    "distance": 926.1358,
+    "length": 0.2235,
+    "angle": 301.6473,
+    "angleSpan": 1.1342,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-30",
+    "distance": 625.2923,
+    "length": 0.4566,
+    "angle": 67.9408,
+    "angleSpan": 2.6155,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-31",
+    "distance": 230.8422,
+    "length": 0.1304,
+    "angle": 334.8642,
+    "angleSpan": 2.9,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-32",
+    "distance": 883.3247,
+    "length": 0.4905,
+    "angle": 66.8009,
+    "angleSpan": 2.395,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-33",
+    "distance": 712.4366,
+    "length": 0.104,
+    "angle": 43.1617,
+    "angleSpan": 1.3704,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-34",
+    "distance": 444.8941,
+    "length": 0.2243,
+    "angle": 122.2447,
+    "angleSpan": 2.0415,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-35",
+    "distance": 947.6955,
+    "length": 0.1138,
+    "angle": 286.9506,
+    "angleSpan": 2.8393,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-36",
+    "distance": 181.8511,
+    "length": 0.3835,
+    "angle": 337.5438,
+    "angleSpan": 2.992,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-37",
+    "distance": 400.0109,
+    "length": 0.4662,
+    "angle": 44.1926,
+    "angleSpan": 2.0482,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-38",
+    "distance": 172.616,
+    "length": 0.4652,
+    "angle": 117.1876,
+    "angleSpan": 1.0228,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-39",
+    "distance": 822.2807,
+    "length": 0.4763,
+    "angle": 261.9477,
+    "angleSpan": 1.117,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-40",
+    "distance": 804.2594,
+    "length": 0.2442,
+    "angle": 87.5437,
+    "angleSpan": 3.2201,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-41",
+    "distance": 277.1057,
+    "length": 0.4499,
+    "angle": 81.6455,
+    "angleSpan": 3.1887,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-42",
+    "distance": 420.4832,
+    "length": 0.3058,
+    "angle": 288.452,
+    "angleSpan": 2.886,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-43",
+    "distance": 943.0197,
+    "length": 0.4776,
+    "angle": 163.5087,
+    "angleSpan": 4.1438,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-44",
+    "distance": 587.4727,
+    "length": 0.425,
+    "angle": 75.5382,
+    "angleSpan": 3.3982,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-45",
+    "distance": 111.026,
+    "length": 0.3267,
+    "angle": 284.2169,
+    "angleSpan": 3.3085,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-46",
+    "distance": 200.4173,
+    "length": 0.3413,
+    "angle": 186.7717,
+    "angleSpan": 3.1475,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-47",
+    "distance": 934.6859,
+    "length": 0.2732,
+    "angle": 18.6821,
+    "angleSpan": 3.3594,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-48",
+    "distance": 171.5136,
+    "length": 0.204,
+    "angle": 103.7659,
+    "angleSpan": 4.1725,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-49",
+    "distance": 367.4606,
+    "length": 0.3369,
+    "angle": 160.9907,
+    "angleSpan": 3.0246,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-50",
+    "distance": 355.7017,
+    "length": 0.3409,
+    "angle": 299.7983,
+    "angleSpan": 4.3399,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-51",
+    "distance": 593.0363,
+    "length": 0.3932,
+    "angle": 214.8334,
+    "angleSpan": 3.5886,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-52",
+    "distance": 471.0774,
+    "length": 0.4659,
+    "angle": 315.5289,
+    "angleSpan": 3.3203,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-53",
+    "distance": 890.6013,
+    "length": 0.2994,
+    "angle": 5.793,
+    "angleSpan": 4.6265,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-54",
+    "distance": 890.7404,
+    "length": 0.3976,
+    "angle": 147.4533,
+    "angleSpan": 4.3574,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-55",
+    "distance": 296.1768,
+    "length": 0.1594,
+    "angle": 329.3327,
+    "angleSpan": 2.3245,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-56",
+    "distance": 657.2344,
+    "length": 0.3112,
+    "angle": 15.1607,
+    "angleSpan": 2.6641,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-57",
+    "distance": 343.8572,
+    "length": 0.4607,
+    "angle": 77.7278,
+    "angleSpan": 3.3929,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-58",
+    "distance": 321.8887,
+    "length": 0.1444,
+    "angle": 235.1817,
+    "angleSpan": 1.3745,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-59",
+    "distance": 290.8678,
+    "length": 0.2024,
+    "angle": 344.0126,
+    "angleSpan": 4.7964,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-60",
+    "distance": 350.9888,
+    "length": 0.475,
+    "angle": 54.9911,
+    "angleSpan": 2.385,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-61",
+    "distance": 944.737,
+    "length": 0.1116,
+    "angle": 64.5268,
+    "angleSpan": 3.6178,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-62",
+    "distance": 652.454,
+    "length": 0.3836,
+    "angle": 303.9906,
+    "angleSpan": 2.0402,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-63",
+    "distance": 428.5003,
+    "length": 0.4156,
+    "angle": 69.3878,
+    "angleSpan": 1.6794,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-64",
+    "distance": 672.1324,
+    "length": 0.3378,
+    "angle": 145.6901,
+    "angleSpan": 2.1805,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-65",
+    "distance": 225.5741,
+    "length": 0.4726,
+    "angle": 109.8275,
+    "angleSpan": 1.0566,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-66",
+    "distance": 317.2411,
+    "length": 0.1036,
+    "angle": 207.8662,
+    "angleSpan": 3.7536,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-67",
+    "distance": 501.7813,
+    "length": 0.4874,
+    "angle": 300.879,
+    "angleSpan": 2.4938,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-68",
+    "distance": 163.6382,
+    "length": 0.238,
+    "angle": 199.8877,
+    "angleSpan": 1.3909,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-69",
+    "distance": 461.287,
+    "length": 0.1393,
+    "angle": 108.2692,
+    "angleSpan": 4.2725,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-70",
+    "distance": 95.5232,
+    "length": 0.3674,
+    "angle": 66.9352,
+    "angleSpan": 1.269,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-71",
+    "distance": 939.5783,
+    "length": 0.261,
+    "angle": 175.6838,
+    "angleSpan": 1.5659,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-72",
+    "distance": 633.3762,
+    "length": 0.3238,
+    "angle": 224.6121,
+    "angleSpan": 1.3457,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-73",
+    "distance": 63.2051,
+    "length": 0.309,
+    "angle": 38.8324,
+    "angleSpan": 2.836,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-74",
+    "distance": 569.0614,
+    "length": 0.3414,
+    "angle": 54.0077,
+    "angleSpan": 2.4585,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-75",
+    "distance": 109.453,
+    "length": 0.1503,
+    "angle": 1.8032,
+    "angleSpan": 3.0686,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-76",
+    "distance": 916.6178,
+    "length": 0.2005,
+    "angle": 295.1856,
+    "angleSpan": 1.1577,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-77",
+    "distance": 128.8572,
+    "length": 0.2292,
+    "angle": 280.182,
+    "angleSpan": 2.4499,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-78",
+    "distance": 1.0481,
+    "length": 0.3743,
+    "angle": 233.4177,
+    "angleSpan": 4.474,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-79",
+    "distance": 523.7928,
+    "length": 0.2231,
+    "angle": 253.3467,
+    "angleSpan": 1.2109,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-80",
+    "distance": 352.2109,
+    "length": 0.374,
+    "angle": 141.8895,
+    "angleSpan": 2.953,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-81",
+    "distance": 941.4645,
+    "length": 0.1403,
+    "angle": 285.0576,
+    "angleSpan": 2.8072,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-82",
+    "distance": 934.5398,
+    "length": 0.4243,
+    "angle": 298.3049,
+    "angleSpan": 1.7357,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-83",
+    "distance": 806.2512,
+    "length": 0.4607,
+    "angle": 285.1612,
+    "angleSpan": 1.3835,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-84",
+    "distance": 270.849,
+    "length": 0.4011,
+    "angle": 293.1536,
+    "angleSpan": 4.5237,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-85",
+    "distance": 918.0348,
+    "length": 0.2284,
+    "angle": 20.998,
+    "angleSpan": 1.5908,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-86",
+    "distance": 389.5397,
+    "length": 0.1646,
+    "angle": 36.4795,
+    "angleSpan": 4.497,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-87",
+    "distance": 512.3642,
+    "length": 0.3245,
+    "angle": 339.958,
+    "angleSpan": 2.8881,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-88",
+    "distance": 317.6288,
+    "length": 0.1309,
+    "angle": 45.7737,
+    "angleSpan": 3.2914,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-89",
+    "distance": 153.1468,
+    "length": 0.171,
+    "angle": 166.2016,
+    "angleSpan": 2.5289,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-90",
+    "distance": 709.7387,
+    "length": 0.3856,
+    "angle": 96.6625,
+    "angleSpan": 2.9003,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-91",
+    "distance": 531.5969,
+    "length": 0.2897,
+    "angle": 15.5087,
+    "angleSpan": 4.7318,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-92",
+    "distance": 881.5942,
+    "length": 0.1074,
+    "angle": 338.1812,
+    "angleSpan": 1.9805,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-93",
+    "distance": 830.7036,
+    "length": 0.4816,
+    "angle": 309.9262,
+    "angleSpan": 2.5986,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-94",
+    "distance": 837.8407,
+    "length": 0.1263,
+    "angle": 278.042,
+    "angleSpan": 2.8334,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-95",
+    "distance": 141.2315,
+    "length": 0.2219,
+    "angle": 218.1704,
+    "angleSpan": 1.988,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-96",
+    "distance": 453.7654,
+    "length": 0.3574,
+    "angle": 238.579,
+    "angleSpan": 2.9871,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-97",
+    "distance": 113.5114,
+    "length": 0.2166,
+    "angle": 39.1283,
+    "angleSpan": 2.9762,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-98",
+    "distance": 468.4686,
+    "length": 0.3332,
+    "angle": 243.7491,
+    "angleSpan": 4.392,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-99",
+    "distance": 353.2072,
+    "length": 0.4356,
+    "angle": 286.7076,
+    "angleSpan": 2.2852,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-100",
+    "distance": 280.9178,
+    "length": 0.2673,
+    "angle": 145.9592,
+    "angleSpan": 3.5525,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-101",
+    "distance": 926.3579,
+    "length": 0.2097,
+    "angle": 138.1569,
+    "angleSpan": 4.8696,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-102",
+    "distance": 910.1708,
+    "length": 0.3246,
+    "angle": 152.5665,
+    "angleSpan": 1.0585,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-103",
+    "distance": 204.1038,
+    "length": 0.2562,
+    "angle": 241.8258,
+    "angleSpan": 3.8244,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-104",
+    "distance": 721.3389,
+    "length": 0.1597,
+    "angle": 134.7146,
+    "angleSpan": 3.3912,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-105",
+    "distance": 152.8993,
+    "length": 0.4786,
+    "angle": 220.4019,
+    "angleSpan": 3.4917,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-106",
+    "distance": 326.7655,
+    "length": 0.244,
+    "angle": 234.2995,
+    "angleSpan": 1.6868,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-107",
+    "distance": 44.2913,
+    "length": 0.3707,
+    "angle": 43.9379,
+    "angleSpan": 4.4457,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-108",
+    "distance": 727.2766,
+    "length": 0.2013,
+    "angle": 130.3341,
+    "angleSpan": 2.4209,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-109",
+    "distance": 38.3669,
+    "length": 0.244,
+    "angle": 305.7909,
+    "angleSpan": 2.4827,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-110",
+    "distance": 671.5209,
+    "length": 0.4206,
+    "angle": 306.5764,
+    "angleSpan": 2.2401,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-111",
+    "distance": 902.8746,
+    "length": 0.4273,
+    "angle": 307.0835,
+    "angleSpan": 4.4713,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-112",
+    "distance": 296.886,
+    "length": 0.223,
+    "angle": 43.274,
+    "angleSpan": 3.519,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-113",
+    "distance": 248.8782,
+    "length": 0.1598,
+    "angle": 55.3733,
+    "angleSpan": 3.2525,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-114",
+    "distance": 80.2086,
+    "length": 0.4966,
+    "angle": 180.8039,
+    "angleSpan": 3.2264,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-115",
+    "distance": 356.3157,
+    "length": 0.3735,
+    "angle": 172.4307,
+    "angleSpan": 3.427,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-116",
+    "distance": 291.5888,
+    "length": 0.1556,
+    "angle": 205.7308,
+    "angleSpan": 2.8629,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-117",
+    "distance": 460.3669,
+    "length": 0.3353,
+    "angle": 281.1196,
+    "angleSpan": 1.788,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-118",
+    "distance": 176.6373,
+    "length": 0.3613,
+    "angle": 16.7328,
+    "angleSpan": 1.2448,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-119",
+    "distance": 603.6728,
+    "length": 0.1263,
+    "angle": 33.5545,
+    "angleSpan": 3.2159,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-120",
+    "distance": 883.4594,
+    "length": 0.4251,
+    "angle": 75.8965,
+    "angleSpan": 4.9882,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-121",
+    "distance": 162.4207,
+    "length": 0.3477,
+    "angle": 50.6709,
+    "angleSpan": 1.732,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-122",
+    "distance": 415.6266,
+    "length": 0.4472,
+    "angle": 128.9387,
+    "angleSpan": 1.096,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-123",
+    "distance": 709.8703,
+    "length": 0.4607,
+    "angle": 5.3499,
+    "angleSpan": 2.2466,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-124",
+    "distance": 448.6881,
+    "length": 0.2889,
+    "angle": 325.739,
+    "angleSpan": 2.7868,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-125",
+    "distance": 32.9146,
+    "length": 0.2703,
+    "angle": 164.5251,
+    "angleSpan": 2.8999,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-126",
+    "distance": 260.6566,
+    "length": 0.4493,
+    "angle": 236.4573,
+    "angleSpan": 2.0227,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-127",
+    "distance": 79.15,
+    "length": 0.3432,
+    "angle": 61.5133,
+    "angleSpan": 4.1852,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-128",
+    "distance": 317.4915,
+    "length": 0.3873,
+    "angle": 290.6892,
+    "angleSpan": 2.6256,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-129",
+    "distance": 815.5747,
+    "length": 0.3087,
+    "angle": 2.3064,
+    "angleSpan": 3.442,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-130",
+    "distance": 588.4897,
+    "length": 0.4229,
+    "angle": 260.8605,
+    "angleSpan": 1.9577,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-131",
+    "distance": 960.1772,
+    "length": 0.1602,
+    "angle": 61.5918,
+    "angleSpan": 1.6276,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-132",
+    "distance": 701.1939,
+    "length": 0.1167,
+    "angle": 232.2512,
+    "angleSpan": 4.5444,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-133",
+    "distance": 740.6455,
+    "length": 0.2786,
+    "angle": 258.9176,
+    "angleSpan": 4.0489,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-134",
+    "distance": 538.2582,
+    "length": 0.4584,
+    "angle": 223.4224,
+    "angleSpan": 2.8536,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-135",
+    "distance": 624.6743,
+    "length": 0.3171,
+    "angle": 59.853,
+    "angleSpan": 4.175,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-136",
+    "distance": 26.4614,
+    "length": 0.3018,
+    "angle": 209.8152,
+    "angleSpan": 1.4641,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-137",
+    "distance": 530.2165,
+    "length": 0.1855,
+    "angle": 31.2556,
+    "angleSpan": 2.6749,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-138",
+    "distance": 904.3151,
+    "length": 0.1902,
+    "angle": 287.1276,
+    "angleSpan": 4.786,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-139",
+    "distance": 662.9924,
+    "length": 0.1973,
+    "angle": 285.5933,
+    "angleSpan": 1.8706,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-140",
+    "distance": 76.8602,
+    "length": 0.4424,
+    "angle": 287.3021,
+    "angleSpan": 2.9191,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-141",
+    "distance": 956.2816,
+    "length": 0.3531,
+    "angle": 274.8152,
+    "angleSpan": 1.4619,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-142",
+    "distance": 791.8418,
+    "length": 0.4384,
+    "angle": 193.7417,
+    "angleSpan": 4.1654,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-143",
+    "distance": 110.3198,
+    "length": 0.1976,
+    "angle": 249.6555,
+    "angleSpan": 2.2846,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-144",
+    "distance": 652.783,
+    "length": 0.4255,
+    "angle": 110.2223,
+    "angleSpan": 1.1324,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-145",
+    "distance": 736.3853,
+    "length": 0.3323,
+    "angle": 254.7199,
+    "angleSpan": 2.6894,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-146",
+    "distance": 808.8991,
+    "length": 0.4811,
+    "angle": 326.5351,
+    "angleSpan": 1.569,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-147",
+    "distance": 217.5473,
+    "length": 0.4428,
+    "angle": 296.9508,
+    "angleSpan": 3.4621,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-148",
+    "distance": 751.6877,
+    "length": 0.4485,
+    "angle": 12.4809,
+    "angleSpan": 4.1898,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-149",
+    "distance": 363.0109,
+    "length": 0.2977,
+    "angle": 111.1204,
+    "angleSpan": 3.0656,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-150",
+    "distance": 959.9798,
+    "length": 0.4487,
+    "angle": 199.5479,
+    "angleSpan": 3.8159,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-151",
+    "distance": 766.5901,
+    "length": 0.3899,
+    "angle": 250.2777,
+    "angleSpan": 4.625,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-152",
+    "distance": 233.8962,
+    "length": 0.3075,
+    "angle": 274.2655,
+    "angleSpan": 3.6429,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-153",
+    "distance": 865.8403,
+    "length": 0.1738,
+    "angle": 130.1254,
+    "angleSpan": 1.001,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-154",
+    "distance": 275.6155,
+    "length": 0.1583,
+    "angle": 239.1607,
+    "angleSpan": 1.6968,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-155",
+    "distance": 617.6169,
+    "length": 0.47,
+    "angle": 248.021,
+    "angleSpan": 1.4434,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-156",
+    "distance": 424.3992,
+    "length": 0.4131,
+    "angle": 302.3273,
+    "angleSpan": 1.2327,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-157",
+    "distance": 240.5569,
+    "length": 0.4181,
+    "angle": 289.3619,
+    "angleSpan": 1.6283,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-158",
+    "distance": 506.6051,
+    "length": 0.4414,
+    "angle": 31.5452,
+    "angleSpan": 1.7937,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-159",
+    "distance": 969.4205,
+    "length": 0.1224,
+    "angle": 188.3304,
+    "angleSpan": 4.2673,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-160",
+    "distance": 997.6702,
+    "length": 0.3928,
+    "angle": 98.2474,
+    "angleSpan": 2.3735,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-161",
+    "distance": 290.2481,
+    "length": 0.383,
+    "angle": 146.01,
+    "angleSpan": 2.1286,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-162",
+    "distance": 64.0266,
+    "length": 0.1345,
+    "angle": 212.2236,
+    "angleSpan": 2.4632,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-163",
+    "distance": 384.2464,
+    "length": 0.1695,
+    "angle": 109.9373,
+    "angleSpan": 4.4772,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-164",
+    "distance": 44.39,
+    "length": 0.2176,
+    "angle": 82.6521,
+    "angleSpan": 3.2263,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-165",
+    "distance": 186.436,
+    "length": 0.1662,
+    "angle": 296.2866,
+    "angleSpan": 2.5681,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-166",
+    "distance": 90.6179,
+    "length": 0.472,
+    "angle": 72.5655,
+    "angleSpan": 2.8117,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-167",
+    "distance": 147.6642,
+    "length": 0.1126,
+    "angle": 232.7041,
+    "angleSpan": 2.3559,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-168",
+    "distance": 827.5978,
+    "length": 0.2258,
+    "angle": 154.6407,
+    "angleSpan": 1.8947,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-169",
+    "distance": 913.1358,
+    "length": 0.4717,
+    "angle": 15.2358,
+    "angleSpan": 4.6363,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-170",
+    "distance": 659.2164,
+    "length": 0.3404,
+    "angle": 240.7223,
+    "angleSpan": 4.1581,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-171",
+    "distance": 767.0607,
+    "length": 0.1999,
+    "angle": 328.3605,
+    "angleSpan": 4.6831,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-172",
+    "distance": 450.0242,
+    "length": 0.1307,
+    "angle": 148.1621,
+    "angleSpan": 3.3573,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-173",
+    "distance": 858.251,
+    "length": 0.4271,
+    "angle": 52.4826,
+    "angleSpan": 2.4503,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-174",
+    "distance": 730.2394,
+    "length": 0.3719,
+    "angle": 52.8466,
+    "angleSpan": 2.7904,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-175",
+    "distance": 608.5608,
+    "length": 0.3473,
+    "angle": 168.672,
+    "angleSpan": 3.8557,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-176",
+    "distance": 143.4208,
+    "length": 0.2813,
+    "angle": 303.5982,
+    "angleSpan": 3.3291,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-177",
+    "distance": 406.3233,
+    "length": 0.3801,
+    "angle": 25.0293,
+    "angleSpan": 4.3791,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-178",
+    "distance": 223.7039,
+    "length": 0.4266,
+    "angle": 191.921,
+    "angleSpan": 3.1698,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-179",
+    "distance": 410.512,
+    "length": 0.1307,
+    "angle": 209.648,
+    "angleSpan": 1.3931,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-180",
+    "distance": 766.7224,
+    "length": 0.1189,
+    "angle": 88.438,
+    "angleSpan": 1.8045,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-181",
+    "distance": 510.6961,
+    "length": 0.1435,
+    "angle": 323.6491,
+    "angleSpan": 4.1569,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-182",
+    "distance": 294.3922,
+    "length": 0.4839,
+    "angle": 34.7843,
+    "angleSpan": 4.13,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-183",
+    "distance": 587.1526,
+    "length": 0.4201,
+    "angle": 25.907,
+    "angleSpan": 4.6458,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-184",
+    "distance": 788.4763,
+    "length": 0.2444,
+    "angle": 106.0386,
+    "angleSpan": 4.4009,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-185",
+    "distance": 187.6839,
+    "length": 0.1849,
+    "angle": 211.1586,
+    "angleSpan": 3.9112,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-186",
+    "distance": 24.4956,
+    "length": 0.2163,
+    "angle": 139.3488,
+    "angleSpan": 4.0338,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-187",
+    "distance": 892.7913,
+    "length": 0.2471,
+    "angle": 137.7594,
+    "angleSpan": 2.9294,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-188",
+    "distance": 503.1979,
+    "length": 0.1304,
+    "angle": 295.856,
+    "angleSpan": 1.4876,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-189",
+    "distance": 124.8649,
+    "length": 0.4463,
+    "angle": 351.5114,
+    "angleSpan": 2.4373,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-190",
+    "distance": 337.8621,
+    "length": 0.2137,
+    "angle": 165.491,
+    "angleSpan": 3.7227,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-191",
+    "distance": 466.3996,
+    "length": 0.1208,
+    "angle": 109.061,
+    "angleSpan": 1.2907,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-192",
+    "distance": 920.4853,
+    "length": 0.1104,
+    "angle": 269.027,
+    "angleSpan": 3.4181,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-193",
+    "distance": 897.9324,
+    "length": 0.1782,
+    "angle": 259.649,
+    "angleSpan": 1.2613,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-194",
+    "distance": 203.1922,
+    "length": 0.2342,
+    "angle": 6.8899,
+    "angleSpan": 4.8422,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-195",
+    "distance": 953.4045,
+    "length": 0.1307,
+    "angle": 290.824,
+    "angleSpan": 3.2604,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-196",
+    "distance": 201.322,
+    "length": 0.3013,
+    "angle": 301.9044,
+    "angleSpan": 2.463,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-197",
+    "distance": 558.5573,
+    "length": 0.192,
+    "angle": 342.4783,
+    "angleSpan": 1.5434,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-198",
+    "distance": 582.2039,
+    "length": 0.1111,
+    "angle": 289.1862,
+    "angleSpan": 2.3593,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-199",
+    "distance": 736.8389,
+    "length": 0.1938,
+    "angle": 173.9791,
+    "angleSpan": 2.062,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-200",
+    "distance": 387.3966,
+    "length": 0.1378,
+    "angle": 111.8554,
+    "angleSpan": 4.1954,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-201",
+    "distance": 318.4681,
+    "length": 0.4374,
+    "angle": 3.8744,
+    "angleSpan": 2.3536,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-202",
+    "distance": 653.1497,
+    "length": 0.4761,
+    "angle": 151.0415,
+    "angleSpan": 2.0666,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-203",
+    "distance": 79.2978,
+    "length": 0.4052,
+    "angle": 0.0275,
+    "angleSpan": 1.3068,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-204",
+    "distance": 932.0432,
+    "length": 0.1222,
+    "angle": 65.0168,
+    "angleSpan": 4.098,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-205",
+    "distance": 386.1788,
+    "length": 0.2691,
+    "angle": 42.4186,
+    "angleSpan": 4.535,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-206",
+    "distance": 461.3183,
+    "length": 0.3424,
+    "angle": 303.3138,
+    "angleSpan": 1.1936,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-207",
+    "distance": 886.6234,
+    "length": 0.2633,
+    "angle": 308.9801,
+    "angleSpan": 4.1148,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-208",
+    "distance": 547.7167,
+    "length": 0.2444,
+    "angle": 234.5052,
+    "angleSpan": 3.2278,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-209",
+    "distance": 151.4497,
+    "length": 0.3451,
+    "angle": 305.1264,
+    "angleSpan": 2.0392,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-210",
+    "distance": 736.8061,
+    "length": 0.307,
+    "angle": 219.0463,
+    "angleSpan": 2.3452,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-211",
+    "distance": 205.3456,
+    "length": 0.2128,
+    "angle": 229.0091,
+    "angleSpan": 1.0115,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-212",
+    "distance": 197.9223,
+    "length": 0.2698,
+    "angle": 118.2238,
+    "angleSpan": 2.2039,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-213",
+    "distance": 799.3467,
+    "length": 0.3991,
+    "angle": 299.0136,
+    "angleSpan": 1.905,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-214",
+    "distance": 204.9332,
+    "length": 0.2741,
+    "angle": 78.5991,
+    "angleSpan": 3.163,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-215",
+    "distance": 275.9353,
+    "length": 0.3068,
+    "angle": 98.2247,
+    "angleSpan": 2.0957,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-216",
+    "distance": 516.4482,
+    "length": 0.3517,
+    "angle": 128.723,
+    "angleSpan": 2.3429,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-217",
+    "distance": 842.961,
+    "length": 0.3792,
+    "angle": 327.6698,
+    "angleSpan": 1.2856,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-218",
+    "distance": 241.2451,
+    "length": 0.2408,
+    "angle": 45.7867,
+    "angleSpan": 4.0362,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-219",
+    "distance": 211.3864,
+    "length": 0.4311,
+    "angle": 301.9819,
+    "angleSpan": 1.8629,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-220",
+    "distance": 308.6505,
+    "length": 0.4868,
+    "angle": 52.9461,
+    "angleSpan": 1.1023,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-221",
+    "distance": 513.4118,
+    "length": 0.4671,
+    "angle": 354.1818,
+    "angleSpan": 3.257,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-222",
+    "distance": 927.0827,
+    "length": 0.4192,
+    "angle": 17.7752,
+    "angleSpan": 1.6616,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-223",
+    "distance": 833.404,
+    "length": 0.1868,
+    "angle": 271.0678,
+    "angleSpan": 2.1373,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-224",
+    "distance": 870.7435,
+    "length": 0.2996,
+    "angle": 119.1798,
+    "angleSpan": 3.1342,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-225",
+    "distance": 76.0498,
+    "length": 0.2833,
+    "angle": 225.6938,
+    "angleSpan": 2.5013,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-226",
+    "distance": 413.6258,
+    "length": 0.4495,
+    "angle": 215.9447,
+    "angleSpan": 2.5935,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-227",
+    "distance": 368.5741,
+    "length": 0.4631,
+    "angle": 45.1069,
+    "angleSpan": 3.4371,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-228",
+    "distance": 848.4181,
+    "length": 0.4252,
+    "angle": 308.3449,
+    "angleSpan": 2.1215,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-229",
+    "distance": 191.5069,
+    "length": 0.1834,
+    "angle": 247.2306,
+    "angleSpan": 4.3188,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-230",
+    "distance": 450.2844,
+    "length": 0.1661,
+    "angle": 21.1778,
+    "angleSpan": 4.3684,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-231",
+    "distance": 971.319,
+    "length": 0.4117,
+    "angle": 67.5667,
+    "angleSpan": 2.5486,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-232",
+    "distance": 875.8457,
+    "length": 0.1873,
+    "angle": 281.1143,
+    "angleSpan": 4.8235,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-233",
+    "distance": 318.7102,
+    "length": 0.257,
+    "angle": 21.2575,
+    "angleSpan": 1.3079,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-234",
+    "distance": 706.7113,
+    "length": 0.4924,
+    "angle": 171.9159,
+    "angleSpan": 1.0458,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-235",
+    "distance": 8.2782,
+    "length": 0.3005,
+    "angle": 88.8619,
+    "angleSpan": 3.6698,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-236",
+    "distance": 378.7638,
+    "length": 0.2269,
+    "angle": 211.7257,
+    "angleSpan": 2.388,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-237",
+    "distance": 354.4315,
+    "length": 0.1327,
+    "angle": 176.5633,
+    "angleSpan": 4.4888,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-238",
+    "distance": 179.2325,
+    "length": 0.1345,
+    "angle": 351.5335,
+    "angleSpan": 1.7363,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-239",
+    "distance": 60.6006,
+    "length": 0.202,
+    "angle": 241.8334,
+    "angleSpan": 4.4001,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-240",
+    "distance": 131.1255,
+    "length": 0.1493,
+    "angle": 168.4529,
+    "angleSpan": 1.3118,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-241",
+    "distance": 959.7385,
+    "length": 0.1116,
+    "angle": 328.9481,
+    "angleSpan": 2.0476,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-242",
+    "distance": 718.958,
+    "length": 0.1794,
+    "angle": 288.3594,
+    "angleSpan": 2.7177,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-243",
+    "distance": 280.7372,
+    "length": 0.2248,
+    "angle": 239.4138,
+    "angleSpan": 3.3199,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-244",
+    "distance": 826.8402,
+    "length": 0.1535,
+    "angle": 18.8141,
+    "angleSpan": 2.1249,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-245",
+    "distance": 718.3699,
+    "length": 0.3271,
+    "angle": 341.9667,
+    "angleSpan": 4.291,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-246",
+    "distance": 329.6849,
+    "length": 0.3188,
+    "angle": 48.6449,
+    "angleSpan": 1.9099,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-247",
+    "distance": 907.47,
+    "length": 0.403,
+    "angle": 270.4411,
+    "angleSpan": 2.5707,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-248",
+    "distance": 428.0062,
+    "length": 0.1728,
+    "angle": 273.0037,
+    "angleSpan": 2.427,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-249",
+    "distance": 371.3518,
+    "length": 0.1936,
+    "angle": 161.5109,
+    "angleSpan": 3.6819,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-250",
+    "distance": 378.898,
+    "length": 0.4857,
+    "angle": 83.6902,
+    "angleSpan": 4.6838,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-251",
+    "distance": 78.1708,
+    "length": 0.357,
+    "angle": 75.9928,
+    "angleSpan": 2.3382,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-252",
+    "distance": 988.4465,
+    "length": 0.1469,
+    "angle": 77.439,
+    "angleSpan": 1.0534,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-253",
+    "distance": 580.9719,
+    "length": 0.4263,
+    "angle": 81.0394,
+    "angleSpan": 3.8205,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-254",
+    "distance": 523.0371,
+    "length": 0.2666,
+    "angle": 255.0881,
+    "angleSpan": 4.4223,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-255",
+    "distance": 65.6898,
+    "length": 0.4057,
+    "angle": 88.0917,
+    "angleSpan": 2.7179,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-256",
+    "distance": 261.1011,
+    "length": 0.4807,
+    "angle": 299.0849,
+    "angleSpan": 4.6525,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-257",
+    "distance": 96.5067,
+    "length": 0.3907,
+    "angle": 353.7725,
+    "angleSpan": 1.9152,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-258",
+    "distance": 693.9697,
+    "length": 0.2032,
+    "angle": 271.0501,
+    "angleSpan": 4.231,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-259",
+    "distance": 208.3452,
+    "length": 0.2032,
+    "angle": 44.8923,
+    "angleSpan": 4.4906,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-260",
+    "distance": 140.4242,
+    "length": 0.3977,
+    "angle": 129.2534,
+    "angleSpan": 3.8812,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-261",
+    "distance": 650.8417,
+    "length": 0.4261,
+    "angle": 31.7123,
+    "angleSpan": 1.0416,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-262",
+    "distance": 826.5101,
+    "length": 0.3746,
+    "angle": 247.7232,
+    "angleSpan": 4.8146,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-263",
+    "distance": 146.9886,
+    "length": 0.1463,
+    "angle": 26.0284,
+    "angleSpan": 2.8966,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-264",
+    "distance": 587.1709,
+    "length": 0.158,
+    "angle": 14.237,
+    "angleSpan": 1.5848,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-265",
+    "distance": 765.1295,
+    "length": 0.1195,
+    "angle": 56.4298,
+    "angleSpan": 4.8641,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-266",
+    "distance": 940.4014,
+    "length": 0.2108,
+    "angle": 331.2415,
+    "angleSpan": 4.4011,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-267",
+    "distance": 900.4439,
+    "length": 0.4003,
+    "angle": 310.4913,
+    "angleSpan": 4.6175,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-268",
+    "distance": 7.0797,
+    "length": 0.3809,
+    "angle": 275.0928,
+    "angleSpan": 4.0242,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-269",
+    "distance": 998.9753,
+    "length": 0.451,
+    "angle": 337.3958,
+    "angleSpan": 4.3593,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-270",
+    "distance": 135.0119,
+    "length": 0.4986,
+    "angle": 201.0905,
+    "angleSpan": 1.2144,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-271",
+    "distance": 99.963,
+    "length": 0.4173,
+    "angle": 124.8621,
+    "angleSpan": 1.0539,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-272",
+    "distance": 492.6299,
+    "length": 0.1503,
+    "angle": 186.4297,
+    "angleSpan": 4.4215,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-273",
+    "distance": 885.3686,
+    "length": 0.2519,
+    "angle": 5.7038,
+    "angleSpan": 1.9331,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-274",
+    "distance": 276.4979,
+    "length": 0.3034,
+    "angle": 187.4185,
+    "angleSpan": 2.0386,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-275",
+    "distance": 807.4697,
+    "length": 0.3669,
+    "angle": 86.6893,
+    "angleSpan": 3.4067,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-276",
+    "distance": 817.5145,
+    "length": 0.3617,
+    "angle": 205.0347,
+    "angleSpan": 2.0375,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-277",
+    "distance": 367.308,
+    "length": 0.4533,
+    "angle": 277.2863,
+    "angleSpan": 3.8073,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-278",
+    "distance": 548.3836,
+    "length": 0.1604,
+    "angle": 323.8811,
+    "angleSpan": 1.6756,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-279",
+    "distance": 478.1561,
+    "length": 0.1677,
+    "angle": 158.5314,
+    "angleSpan": 3.4077,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-280",
+    "distance": 982.9822,
+    "length": 0.4732,
+    "angle": 92.1054,
+    "angleSpan": 3.8822,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-281",
+    "distance": 605.5293,
+    "length": 0.4538,
+    "angle": 218.1653,
+    "angleSpan": 2.4537,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-282",
+    "distance": 853.5472,
+    "length": 0.1207,
+    "angle": 53.2897,
+    "angleSpan": 4.085,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-283",
+    "distance": 917.6878,
+    "length": 0.2138,
+    "angle": 33.0537,
+    "angleSpan": 3.3172,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-284",
+    "distance": 100.3029,
+    "length": 0.1468,
+    "angle": 130.9632,
+    "angleSpan": 3.9674,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-285",
+    "distance": 370.7572,
+    "length": 0.202,
+    "angle": 116.2673,
+    "angleSpan": 3.4752,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-286",
+    "distance": 363.7628,
+    "length": 0.3536,
+    "angle": 23.859,
+    "angleSpan": 4.6299,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-287",
+    "distance": 558.1287,
+    "length": 0.1758,
+    "angle": 257.1123,
+    "angleSpan": 2.7876,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-288",
+    "distance": 749.8852,
+    "length": 0.1059,
+    "angle": 35.2008,
+    "angleSpan": 2.8959,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-289",
+    "distance": 397.3973,
+    "length": 0.2946,
+    "angle": 221.342,
+    "angleSpan": 2.062,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-290",
+    "distance": 383.9526,
+    "length": 0.1651,
+    "angle": 28.9529,
+    "angleSpan": 3.8266,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-291",
+    "distance": 609.0821,
+    "length": 0.4015,
+    "angle": 75.9747,
+    "angleSpan": 2.6317,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-292",
+    "distance": 281.6165,
+    "length": 0.347,
+    "angle": 191.0464,
+    "angleSpan": 2.3595,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-293",
+    "distance": 786.5078,
+    "length": 0.4194,
+    "angle": 148.6974,
+    "angleSpan": 3.0877,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-294",
+    "distance": 196.3985,
+    "length": 0.324,
+    "angle": 81.3317,
+    "angleSpan": 1.7374,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-295",
+    "distance": 2.159,
+    "length": 0.2674,
+    "angle": 347.2736,
+    "angleSpan": 1.3252,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-296",
+    "distance": 749.4782,
+    "length": 0.234,
+    "angle": 67.8049,
+    "angleSpan": 1.9568,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-297",
+    "distance": 282.5639,
+    "length": 0.1981,
+    "angle": 299.9677,
+    "angleSpan": 4.6926,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-298",
+    "distance": 344.6657,
+    "length": 0.3719,
+    "angle": 155.4138,
+    "angleSpan": 4.0302,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-299",
+    "distance": 214.2918,
+    "length": 0.1806,
+    "angle": 242.0923,
+    "angleSpan": 3.0185,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-300",
+    "distance": 979.9379,
+    "length": 0.2189,
+    "angle": 204.2991,
+    "angleSpan": 3.0724,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-301",
+    "distance": 155.4423,
+    "length": 0.3513,
+    "angle": 22.8624,
+    "angleSpan": 2.9365,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-302",
+    "distance": 636.3242,
+    "length": 0.1614,
+    "angle": 48.8014,
+    "angleSpan": 2.7277,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-303",
+    "distance": 89.8153,
+    "length": 0.3278,
+    "angle": 149.8668,
+    "angleSpan": 3.8438,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-304",
+    "distance": 930.8981,
+    "length": 0.4737,
+    "angle": 64.1032,
+    "angleSpan": 3.6193,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-305",
+    "distance": 756.0639,
+    "length": 0.1525,
+    "angle": 331.4898,
+    "angleSpan": 2.1623,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-306",
+    "distance": 314.7105,
+    "length": 0.3286,
+    "angle": 177.6459,
+    "angleSpan": 1.5979,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-307",
+    "distance": 172.9429,
+    "length": 0.1322,
+    "angle": 300.7201,
+    "angleSpan": 3.3174,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-308",
+    "distance": 218.7369,
+    "length": 0.1516,
+    "angle": 201.0105,
+    "angleSpan": 1.572,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-309",
+    "distance": 207.5856,
+    "length": 0.3744,
+    "angle": 153.7754,
+    "angleSpan": 1.9249,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-310",
+    "distance": 791.4051,
+    "length": 0.4134,
+    "angle": 98.0836,
+    "angleSpan": 4.3009,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-311",
+    "distance": 801.2746,
+    "length": 0.3264,
+    "angle": 152.569,
+    "angleSpan": 1.3241,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-312",
+    "distance": 232.0202,
+    "length": 0.193,
+    "angle": 47.7305,
+    "angleSpan": 4.7858,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-313",
+    "distance": 141.4006,
+    "length": 0.2196,
+    "angle": 258.9083,
+    "angleSpan": 1.6053,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-314",
+    "distance": 238.69,
+    "length": 0.3135,
+    "angle": 331.9056,
+    "angleSpan": 1.0347,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-315",
+    "distance": 359.9213,
+    "length": 0.1884,
+    "angle": 74.5479,
+    "angleSpan": 3.2764,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-316",
+    "distance": 327.3379,
+    "length": 0.4742,
+    "angle": 199.792,
+    "angleSpan": 4.3997,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-317",
+    "distance": 36.8378,
+    "length": 0.3415,
+    "angle": 2.423,
+    "angleSpan": 1.2299,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-318",
+    "distance": 741.6206,
+    "length": 0.3262,
+    "angle": 221.1279,
+    "angleSpan": 4.6656,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-319",
+    "distance": 84.7137,
+    "length": 0.1638,
+    "angle": 160.7211,
+    "angleSpan": 4.1018,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-320",
+    "distance": 485.9542,
+    "length": 0.1137,
+    "angle": 59.5633,
+    "angleSpan": 2.1434,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-321",
+    "distance": 859.0675,
+    "length": 0.1333,
+    "angle": 280.8245,
+    "angleSpan": 3.7048,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-322",
+    "distance": 589.3341,
+    "length": 0.2861,
+    "angle": 302.5328,
+    "angleSpan": 3.1834,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-323",
+    "distance": 664.1466,
+    "length": 0.2961,
+    "angle": 274.3976,
+    "angleSpan": 1.3227,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-324",
+    "distance": 134.6173,
+    "length": 0.3532,
+    "angle": 329.3963,
+    "angleSpan": 4.9822,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-325",
+    "distance": 609.6274,
+    "length": 0.4743,
+    "angle": 21.9765,
+    "angleSpan": 4.3404,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-326",
+    "distance": 905.9623,
+    "length": 0.1367,
+    "angle": 179.3294,
+    "angleSpan": 4.7195,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-327",
+    "distance": 157.6163,
+    "length": 0.3888,
+    "angle": 189.075,
+    "angleSpan": 4.9864,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-328",
+    "distance": 246.0513,
+    "length": 0.2677,
+    "angle": 259.7577,
+    "angleSpan": 2.6786,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-329",
+    "distance": 894.0462,
+    "length": 0.2118,
+    "angle": 174.5148,
+    "angleSpan": 1.6418,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-330",
+    "distance": 300.8022,
+    "length": 0.3848,
+    "angle": 292.9497,
+    "angleSpan": 4.1819,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-331",
+    "distance": 545.1438,
+    "length": 0.3535,
+    "angle": 27.2984,
+    "angleSpan": 1.8683,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-332",
+    "distance": 796.9,
+    "length": 0.4458,
+    "angle": 317.6977,
+    "angleSpan": 2.76,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-333",
+    "distance": 80.64,
+    "length": 0.3453,
+    "angle": 285.525,
+    "angleSpan": 2.2193,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-334",
+    "distance": 133.4192,
+    "length": 0.2912,
+    "angle": 238.4128,
+    "angleSpan": 4.4104,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-335",
+    "distance": 404.4796,
+    "length": 0.446,
+    "angle": 347.8384,
+    "angleSpan": 1.0921,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-336",
+    "distance": 120.5965,
+    "length": 0.1187,
+    "angle": 6.2598,
+    "angleSpan": 1.4754,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-337",
+    "distance": 71.5536,
+    "length": 0.1678,
+    "angle": 302.6461,
+    "angleSpan": 3.7136,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-338",
+    "distance": 80.0986,
+    "length": 0.1241,
+    "angle": 345.9913,
+    "angleSpan": 3.1144,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-339",
+    "distance": 342.4884,
+    "length": 0.2581,
+    "angle": 42.0334,
+    "angleSpan": 2.5003,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-340",
+    "distance": 92.3621,
+    "length": 0.3513,
+    "angle": 191.6898,
+    "angleSpan": 4.0823,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-341",
+    "distance": 622.4252,
+    "length": 0.3007,
+    "angle": 99.2578,
+    "angleSpan": 2.3216,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-342",
+    "distance": 557.8944,
+    "length": 0.254,
+    "angle": 329.5649,
+    "angleSpan": 1.1991,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-343",
+    "distance": 779.1321,
+    "length": 0.1541,
+    "angle": 218.9991,
+    "angleSpan": 3.9958,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-344",
+    "distance": 228.588,
+    "length": 0.1896,
+    "angle": 109.7275,
+    "angleSpan": 1.3669,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-345",
+    "distance": 150.8495,
+    "length": 0.2092,
+    "angle": 78.8838,
+    "angleSpan": 4.5364,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-346",
+    "distance": 285.7477,
+    "length": 0.4944,
+    "angle": 49.1142,
+    "angleSpan": 3.6325,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-347",
+    "distance": 584.4893,
+    "length": 0.4327,
+    "angle": 173.4913,
+    "angleSpan": 4.9029,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-348",
+    "distance": 789.7772,
+    "length": 0.2982,
+    "angle": 310.9574,
+    "angleSpan": 1.5046,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-349",
+    "distance": 153.826,
+    "length": 0.3321,
+    "angle": 243.901,
+    "angleSpan": 2.5414,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-350",
+    "distance": 721.5237,
+    "length": 0.2565,
+    "angle": 102.3382,
+    "angleSpan": 1.7517,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-351",
+    "distance": 784.7722,
+    "length": 0.1078,
+    "angle": 3.3984,
+    "angleSpan": 1.813,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-352",
+    "distance": 398.4842,
+    "length": 0.3742,
+    "angle": 344.6091,
+    "angleSpan": 2.634,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-353",
+    "distance": 419.734,
+    "length": 0.297,
+    "angle": 141.9747,
+    "angleSpan": 2.2381,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-354",
+    "distance": 288.4657,
+    "length": 0.2815,
+    "angle": 37.6845,
+    "angleSpan": 2.4335,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-355",
+    "distance": 344.6826,
+    "length": 0.2563,
+    "angle": 221.5982,
+    "angleSpan": 2.6023,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-356",
+    "distance": 467.9282,
+    "length": 0.1254,
+    "angle": 255.1134,
+    "angleSpan": 2.423,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-357",
+    "distance": 994.9497,
+    "length": 0.4901,
+    "angle": 342.9481,
+    "angleSpan": 1.7704,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-358",
+    "distance": 574.7932,
+    "length": 0.2196,
+    "angle": 252.3815,
+    "angleSpan": 3.2321,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-359",
+    "distance": 815.232,
+    "length": 0.4689,
+    "angle": 15.3951,
+    "angleSpan": 1.9353,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-360",
+    "distance": 757.6509,
+    "length": 0.4877,
+    "angle": 166.1601,
+    "angleSpan": 1.7506,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-361",
+    "distance": 616.2589,
+    "length": 0.4438,
+    "angle": 176.4312,
+    "angleSpan": 2.595,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-362",
+    "distance": 160.349,
+    "length": 0.4694,
+    "angle": 195.919,
+    "angleSpan": 2.1099,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-363",
+    "distance": 676.9142,
+    "length": 0.4531,
+    "angle": 75.857,
+    "angleSpan": 3.1111,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-364",
+    "distance": 447.9541,
+    "length": 0.318,
+    "angle": 85.6194,
+    "angleSpan": 1.9356,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-365",
+    "distance": 570.6386,
+    "length": 0.3338,
+    "angle": 212.141,
+    "angleSpan": 1.7206,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-366",
+    "distance": 301.3787,
+    "length": 0.1232,
+    "angle": 125.1926,
+    "angleSpan": 4.2109,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-367",
+    "distance": 995.7376,
+    "length": 0.262,
+    "angle": 198.2222,
+    "angleSpan": 4.6587,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-368",
+    "distance": 497.3418,
+    "length": 0.2995,
+    "angle": 246.8172,
+    "angleSpan": 4.8181,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-369",
+    "distance": 20.9289,
+    "length": 0.3324,
+    "angle": 174.278,
+    "angleSpan": 3.3646,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-370",
+    "distance": 603.2594,
+    "length": 0.4924,
+    "angle": 193.3528,
+    "angleSpan": 1.3341,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-371",
+    "distance": 518.6655,
+    "length": 0.3288,
+    "angle": 149.2259,
+    "angleSpan": 1.7869,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-372",
+    "distance": 17.2345,
+    "length": 0.1007,
+    "angle": 49.6635,
+    "angleSpan": 4.2891,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-373",
+    "distance": 805.895,
+    "length": 0.4567,
+    "angle": 35.0903,
+    "angleSpan": 1.6931,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-374",
+    "distance": 112.823,
+    "length": 0.2662,
+    "angle": 314.14,
+    "angleSpan": 1.5767,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-375",
+    "distance": 759.3838,
+    "length": 0.2778,
+    "angle": 352.428,
+    "angleSpan": 2.5277,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-376",
+    "distance": 77.0211,
+    "length": 0.2721,
+    "angle": 176.6446,
+    "angleSpan": 2.5844,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-377",
+    "distance": 752.7925,
+    "length": 0.4547,
+    "angle": 294.5013,
+    "angleSpan": 1.3215,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-378",
+    "distance": 576.5691,
+    "length": 0.4021,
+    "angle": 330.991,
+    "angleSpan": 2.624,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-379",
+    "distance": 355.7376,
+    "length": 0.4528,
+    "angle": 318.3097,
+    "angleSpan": 2.8666,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-380",
+    "distance": 922.4493,
+    "length": 0.3019,
+    "angle": 11.4725,
+    "angleSpan": 3.2872,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-381",
+    "distance": 725.2746,
+    "length": 0.1566,
+    "angle": 320.3644,
+    "angleSpan": 2.5227,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-382",
+    "distance": 522.5689,
+    "length": 0.4528,
+    "angle": 331.7921,
+    "angleSpan": 2.9787,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-383",
+    "distance": 518.6624,
+    "length": 0.3878,
+    "angle": 32.7059,
+    "angleSpan": 1.8162,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-384",
+    "distance": 984.7327,
+    "length": 0.3468,
+    "angle": 201.2595,
+    "angleSpan": 1.7556,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-385",
+    "distance": 183.2152,
+    "length": 0.2266,
+    "angle": 152.6069,
+    "angleSpan": 4.8198,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-386",
+    "distance": 871.7686,
+    "length": 0.2675,
+    "angle": 8.7482,
+    "angleSpan": 2.8735,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-387",
+    "distance": 44.3701,
+    "length": 0.4949,
+    "angle": 338.6685,
+    "angleSpan": 2.125,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-388",
+    "distance": 846.5664,
+    "length": 0.4137,
+    "angle": 343.5208,
+    "angleSpan": 4.6057,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-389",
+    "distance": 638.7371,
+    "length": 0.2011,
+    "angle": 54.9762,
+    "angleSpan": 2.436,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-390",
+    "distance": 262.6903,
+    "length": 0.1015,
+    "angle": 299.3541,
+    "angleSpan": 2.1865,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-391",
+    "distance": 354.264,
+    "length": 0.3758,
+    "angle": 350.1963,
+    "angleSpan": 1.931,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-392",
+    "distance": 294.1618,
+    "length": 0.4353,
+    "angle": 68.8475,
+    "angleSpan": 1.0616,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-393",
+    "distance": 498.0752,
+    "length": 0.1557,
+    "angle": 261.9978,
+    "angleSpan": 4.6794,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-394",
+    "distance": 560.9164,
+    "length": 0.1832,
+    "angle": 76.7234,
+    "angleSpan": 1.7293,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-395",
+    "distance": 20.2715,
+    "length": 0.4066,
+    "angle": 135.937,
+    "angleSpan": 4.1233,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-396",
+    "distance": 26.9294,
+    "length": 0.1988,
+    "angle": 123.0687,
+    "angleSpan": 3.0195,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-397",
+    "distance": 26.8672,
+    "length": 0.3275,
+    "angle": 99.563,
+    "angleSpan": 3.5448,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-398",
+    "distance": 47.1154,
+    "length": 0.101,
+    "angle": 231.6515,
+    "angleSpan": 4.3414,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-399",
+    "distance": 652.6819,
+    "length": 0.464,
+    "angle": 266.083,
+    "angleSpan": 1.4824,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-400",
+    "distance": 895.8171,
+    "length": 0.3714,
+    "angle": 138.3458,
+    "angleSpan": 1.2481,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-401",
+    "distance": 44.5985,
+    "length": 0.4156,
+    "angle": 332.6182,
+    "angleSpan": 2.884,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-402",
+    "distance": 969.0003,
+    "length": 0.2786,
+    "angle": 284.3337,
+    "angleSpan": 1.356,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-403",
+    "distance": 943.2227,
+    "length": 0.429,
+    "angle": 201.0494,
+    "angleSpan": 3.297,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-404",
+    "distance": 213.9117,
+    "length": 0.211,
+    "angle": 106.7752,
+    "angleSpan": 4.2329,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-405",
+    "distance": 911.6734,
+    "length": 0.1035,
+    "angle": 337.9031,
+    "angleSpan": 2.1704,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-406",
+    "distance": 278.6897,
+    "length": 0.2602,
+    "angle": 117.5273,
+    "angleSpan": 4.0709,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-407",
+    "distance": 638.5674,
+    "length": 0.3142,
+    "angle": 14.113,
+    "angleSpan": 1.7692,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-408",
+    "distance": 77.4261,
+    "length": 0.1589,
+    "angle": 161.5244,
+    "angleSpan": 4.4888,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-409",
+    "distance": 237.8312,
+    "length": 0.4198,
+    "angle": 273.9348,
+    "angleSpan": 2.9787,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-410",
+    "distance": 87.0141,
+    "length": 0.3907,
+    "angle": 225.0796,
+    "angleSpan": 4.8231,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-411",
+    "distance": 593.2288,
+    "length": 0.1698,
+    "angle": 270.3224,
+    "angleSpan": 2.8954,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-412",
+    "distance": 85.2236,
+    "length": 0.4745,
+    "angle": 277.1907,
+    "angleSpan": 1.6928,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-413",
+    "distance": 641.3641,
+    "length": 0.1825,
+    "angle": 269.7749,
+    "angleSpan": 4.4512,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-414",
+    "distance": 903.893,
+    "length": 0.3834,
+    "angle": 77.6846,
+    "angleSpan": 3.6749,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-415",
+    "distance": 753.4036,
+    "length": 0.4536,
+    "angle": 329.2443,
+    "angleSpan": 4.4689,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-416",
+    "distance": 143.3805,
+    "length": 0.1761,
+    "angle": 141.174,
+    "angleSpan": 3.4698,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-417",
+    "distance": 650.4827,
+    "length": 0.1263,
+    "angle": 152.7884,
+    "angleSpan": 3.1926,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-418",
+    "distance": 883.8278,
+    "length": 0.3181,
+    "angle": 89.7606,
+    "angleSpan": 1.5739,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-419",
+    "distance": 304.3051,
+    "length": 0.4025,
+    "angle": 187.3747,
+    "angleSpan": 2.5676,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-420",
+    "distance": 475.4088,
+    "length": 0.394,
+    "angle": 2.9609,
+    "angleSpan": 3.245,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-421",
+    "distance": 866.3572,
+    "length": 0.4461,
+    "angle": 236.3117,
+    "angleSpan": 4.6566,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-422",
+    "distance": 662.0325,
+    "length": 0.2746,
+    "angle": 144.0491,
+    "angleSpan": 2.8539,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-423",
+    "distance": 686.8222,
+    "length": 0.3103,
+    "angle": 321.0019,
+    "angleSpan": 1.5553,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-424",
+    "distance": 205.4385,
+    "length": 0.3643,
+    "angle": 62.1272,
+    "angleSpan": 4.095,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-425",
+    "distance": 651.1858,
+    "length": 0.2819,
+    "angle": 141.9913,
+    "angleSpan": 2.2376,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-426",
+    "distance": 220.3977,
+    "length": 0.4593,
+    "angle": 212.3505,
+    "angleSpan": 2.6139,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-427",
+    "distance": 134.9957,
+    "length": 0.4039,
+    "angle": 183.8014,
+    "angleSpan": 3.9574,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-428",
+    "distance": 989.3492,
+    "length": 0.4799,
+    "angle": 284.9707,
+    "angleSpan": 4.1204,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-429",
+    "distance": 479.1108,
+    "length": 0.184,
+    "angle": 252.2605,
+    "angleSpan": 4.1956,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-430",
+    "distance": 389.314,
+    "length": 0.2551,
+    "angle": 151.8887,
+    "angleSpan": 1.2628,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-431",
+    "distance": 298.2709,
+    "length": 0.4987,
+    "angle": 98.2392,
+    "angleSpan": 3.9625,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-432",
+    "distance": 461.9496,
+    "length": 0.4091,
+    "angle": 279.5037,
+    "angleSpan": 4.4046,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-433",
+    "distance": 66.1328,
+    "length": 0.1186,
+    "angle": 274.2266,
+    "angleSpan": 4.8608,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-434",
+    "distance": 174.3065,
+    "length": 0.4456,
+    "angle": 215.669,
+    "angleSpan": 4.098,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-435",
+    "distance": 410.0655,
+    "length": 0.2856,
+    "angle": 158.3017,
+    "angleSpan": 4.9398,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-436",
+    "distance": 934.6993,
+    "length": 0.325,
+    "angle": 213.561,
+    "angleSpan": 2.8113,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-437",
+    "distance": 795.7729,
+    "length": 0.1384,
+    "angle": 123.2006,
+    "angleSpan": 3.7159,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-438",
+    "distance": 858.3675,
+    "length": 0.2854,
+    "angle": 307.3208,
+    "angleSpan": 2.552,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-439",
+    "distance": 200.5272,
+    "length": 0.3036,
+    "angle": 203.7369,
+    "angleSpan": 4.4129,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-440",
+    "distance": 712.9552,
+    "length": 0.2413,
+    "angle": 281.1461,
+    "angleSpan": 3.7408,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-441",
+    "distance": 776.6648,
+    "length": 0.4559,
+    "angle": 336.9929,
+    "angleSpan": 4.1076,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-442",
+    "distance": 846.719,
+    "length": 0.1177,
+    "angle": 83.8703,
+    "angleSpan": 4.0324,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-443",
+    "distance": 861.0574,
+    "length": 0.1883,
+    "angle": 36.5583,
+    "angleSpan": 1.9657,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-444",
+    "distance": 714.9131,
+    "length": 0.1171,
+    "angle": 326.743,
+    "angleSpan": 1.5612,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-445",
+    "distance": 302.03,
+    "length": 0.3064,
+    "angle": 346.3626,
+    "angleSpan": 3.5208,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-446",
+    "distance": 833.5984,
+    "length": 0.331,
+    "angle": 101.4015,
+    "angleSpan": 2.0924,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-447",
+    "distance": 137.5886,
+    "length": 0.3309,
+    "angle": 271.3843,
+    "angleSpan": 4.8835,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-448",
+    "distance": 833.7146,
+    "length": 0.1241,
+    "angle": 42.0375,
+    "angleSpan": 3.3666,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-449",
+    "distance": 624.6485,
+    "length": 0.4921,
+    "angle": 249.3109,
+    "angleSpan": 2.2581,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-450",
+    "distance": 97.1706,
+    "length": 0.1057,
+    "angle": 224.1392,
+    "angleSpan": 1.5735,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-451",
+    "distance": 795.3931,
+    "length": 0.1991,
+    "angle": 23.4445,
+    "angleSpan": 3.6001,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-452",
+    "distance": 789.2159,
+    "length": 0.3847,
+    "angle": 220.0517,
+    "angleSpan": 4.4789,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-453",
+    "distance": 559.0483,
+    "length": 0.1199,
+    "angle": 271.8707,
+    "angleSpan": 3.5268,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-454",
+    "distance": 91.8999,
+    "length": 0.478,
+    "angle": 295.1147,
+    "angleSpan": 2.5754,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-455",
+    "distance": 597.4442,
+    "length": 0.3312,
+    "angle": 328.6714,
+    "angleSpan": 4.0068,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-456",
+    "distance": 591.6032,
+    "length": 0.3592,
+    "angle": 228.0907,
+    "angleSpan": 3.3539,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-457",
+    "distance": 197.2138,
+    "length": 0.4038,
+    "angle": 274.6624,
+    "angleSpan": 1.7392,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-458",
+    "distance": 70.6334,
+    "length": 0.2664,
+    "angle": 58.527,
+    "angleSpan": 3.8125,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-459",
+    "distance": 210.3612,
+    "length": 0.1368,
+    "angle": 98.7732,
+    "angleSpan": 3.4358,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-460",
+    "distance": 863.7666,
+    "length": 0.1136,
+    "angle": 115.942,
+    "angleSpan": 1.1814,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-461",
+    "distance": 265.7529,
+    "length": 0.1378,
+    "angle": 2.4416,
+    "angleSpan": 1.4923,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-462",
+    "distance": 868.4604,
+    "length": 0.3414,
+    "angle": 180.6287,
+    "angleSpan": 2.1612,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-463",
+    "distance": 149.2511,
+    "length": 0.4015,
+    "angle": 294.2996,
+    "angleSpan": 2.1997,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-464",
+    "distance": 781.5771,
+    "length": 0.13,
+    "angle": 187.2315,
+    "angleSpan": 2.2234,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-465",
+    "distance": 925.0854,
+    "length": 0.3727,
+    "angle": 20.7502,
+    "angleSpan": 2.43,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-466",
+    "distance": 319.9532,
+    "length": 0.2189,
+    "angle": 22.2822,
+    "angleSpan": 1.5631,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-467",
+    "distance": 265.8931,
+    "length": 0.1336,
+    "angle": 313.9179,
+    "angleSpan": 1.7164,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-468",
+    "distance": 190.2923,
+    "length": 0.2947,
+    "angle": 280.6083,
+    "angleSpan": 4.7677,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-469",
+    "distance": 562.5173,
+    "length": 0.3723,
+    "angle": 322.1519,
+    "angleSpan": 3.1173,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-470",
+    "distance": 389.0372,
+    "length": 0.1417,
+    "angle": 26.7927,
+    "angleSpan": 2.0118,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-471",
+    "distance": 329.0812,
+    "length": 0.1398,
+    "angle": 259.1128,
+    "angleSpan": 3.28,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-472",
+    "distance": 207.388,
+    "length": 0.2976,
+    "angle": 7.6149,
+    "angleSpan": 3.2858,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-473",
+    "distance": 805.9811,
+    "length": 0.3873,
+    "angle": 335.5869,
+    "angleSpan": 2.168,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-474",
+    "distance": 265.3671,
+    "length": 0.3521,
+    "angle": 37.3682,
+    "angleSpan": 3.3726,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-475",
+    "distance": 992.6688,
+    "length": 0.4282,
+    "angle": 23.3027,
+    "angleSpan": 1.4098,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-476",
+    "distance": 27.2857,
+    "length": 0.3397,
+    "angle": 173.7532,
+    "angleSpan": 1.6405,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-477",
+    "distance": 244.9426,
+    "length": 0.4289,
+    "angle": 242.1927,
+    "angleSpan": 1.4431,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-478",
+    "distance": 533.945,
+    "length": 0.1002,
+    "angle": 296.5315,
+    "angleSpan": 3.7493,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-479",
+    "distance": 168.6936,
+    "length": 0.1999,
+    "angle": 350.3125,
+    "angleSpan": 2.1266,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-480",
+    "distance": 626.1214,
+    "length": 0.1083,
+    "angle": 223.4563,
+    "angleSpan": 3.1791,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-481",
+    "distance": 282.795,
+    "length": 0.3682,
+    "angle": 296.4905,
+    "angleSpan": 2.8936,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-482",
+    "distance": 262.8443,
+    "length": 0.2382,
+    "angle": 191.2656,
+    "angleSpan": 1.3562,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-483",
+    "distance": 713.2332,
+    "length": 0.2132,
+    "angle": 213.5937,
+    "angleSpan": 1.8344,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-484",
+    "distance": 115.9906,
+    "length": 0.1457,
+    "angle": 128.3048,
+    "angleSpan": 1.6777,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-485",
+    "distance": 437.3479,
+    "length": 0.2095,
+    "angle": 35.3518,
+    "angleSpan": 3.9005,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-486",
+    "distance": 12.9273,
+    "length": 0.2655,
+    "angle": 26.9342,
+    "angleSpan": 2.1609,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-487",
+    "distance": 401.4299,
+    "length": 0.3349,
+    "angle": 254.5556,
+    "angleSpan": 2.9992,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-488",
+    "distance": 399.4149,
+    "length": 0.1959,
+    "angle": 155.8444,
+    "angleSpan": 3.9784,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-489",
+    "distance": 993.491,
+    "length": 0.3494,
+    "angle": 158.1489,
+    "angleSpan": 1.7334,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-490",
+    "distance": 562.8862,
+    "length": 0.4897,
+    "angle": 55.6422,
+    "angleSpan": 1.2676,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-491",
+    "distance": 261.2,
+    "length": 0.3788,
+    "angle": 284.903,
+    "angleSpan": 4.5015,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-492",
+    "distance": 183.6511,
+    "length": 0.1065,
+    "angle": 301.3807,
+    "angleSpan": 3.2151,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-493",
+    "distance": 186.6148,
+    "length": 0.276,
+    "angle": 241.5569,
+    "angleSpan": 2.355,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-494",
+    "distance": 0.8297,
+    "length": 0.3302,
+    "angle": 338.618,
+    "angleSpan": 4.6115,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-495",
+    "distance": 675.1154,
+    "length": 0.4836,
+    "angle": 354.1433,
+    "angleSpan": 2.6368,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-496",
+    "distance": 987.3572,
+    "length": 0.3406,
+    "angle": 350.6198,
+    "angleSpan": 2.2375,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-497",
+    "distance": 856.1279,
+    "length": 0.2055,
+    "angle": 241.8668,
+    "angleSpan": 4.0582,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-498",
+    "distance": 605.819,
+    "length": 0.4453,
+    "angle": 216.1054,
+    "angleSpan": 2.1521,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-499",
+    "distance": 549.4372,
+    "length": 0.1521,
+    "angle": 54.5709,
+    "angleSpan": 4.7644,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-500",
+    "distance": 311.3091,
+    "length": 0.2861,
+    "angle": 188.3034,
+    "angleSpan": 1.5065,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-501",
+    "distance": 612.2756,
+    "length": 0.2921,
+    "angle": 139.1894,
+    "angleSpan": 2.9409,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-502",
+    "distance": 264.1301,
+    "length": 0.2252,
+    "angle": 300.0491,
+    "angleSpan": 2.2224,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-503",
+    "distance": 200.0634,
+    "length": 0.3694,
+    "angle": 133.38,
+    "angleSpan": 3.6867,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-504",
+    "distance": 511.7742,
+    "length": 0.3188,
+    "angle": 117.7274,
+    "angleSpan": 2.1127,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-505",
+    "distance": 384.479,
+    "length": 0.3488,
+    "angle": 275.5392,
+    "angleSpan": 1.0186,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-506",
+    "distance": 521.5113,
+    "length": 0.1513,
+    "angle": 71.9523,
+    "angleSpan": 2.0492,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-507",
+    "distance": 454.2511,
+    "length": 0.1004,
+    "angle": 199.3874,
+    "angleSpan": 1.9477,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-508",
+    "distance": 464.0592,
+    "length": 0.4888,
+    "angle": 90.4783,
+    "angleSpan": 4.6905,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-509",
+    "distance": 760.9745,
+    "length": 0.3761,
+    "angle": 131.1079,
+    "angleSpan": 1.3948,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-510",
+    "distance": 173.1913,
+    "length": 0.4219,
+    "angle": 135.8549,
+    "angleSpan": 2.4808,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-511",
+    "distance": 977.5238,
+    "length": 0.4181,
+    "angle": 349.6429,
+    "angleSpan": 1.4005,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-512",
+    "distance": 830.9265,
+    "length": 0.1499,
+    "angle": 70.0445,
+    "angleSpan": 4.8565,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-513",
+    "distance": 59.2141,
+    "length": 0.3175,
+    "angle": 78.5839,
+    "angleSpan": 3.163,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-514",
+    "distance": 630.8116,
+    "length": 0.2049,
+    "angle": 40.8918,
+    "angleSpan": 1.4394,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-515",
+    "distance": 256.8772,
+    "length": 0.4205,
+    "angle": 25.1355,
+    "angleSpan": 4.2943,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-516",
+    "distance": 13.1148,
+    "length": 0.4493,
+    "angle": 286.2323,
+    "angleSpan": 1.493,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-517",
+    "distance": 140.9799,
+    "length": 0.492,
+    "angle": 325.6847,
+    "angleSpan": 3.4034,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-518",
+    "distance": 476.9924,
+    "length": 0.4202,
+    "angle": 324.5125,
+    "angleSpan": 4.0142,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-519",
+    "distance": 268.647,
+    "length": 0.162,
+    "angle": 138.9151,
+    "angleSpan": 2.227,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-520",
+    "distance": 537.0683,
+    "length": 0.1083,
+    "angle": 116.688,
+    "angleSpan": 1.766,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-521",
+    "distance": 59.1495,
+    "length": 0.3845,
+    "angle": 238.5349,
+    "angleSpan": 3.3716,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-522",
+    "distance": 907.1273,
+    "length": 0.2964,
+    "angle": 125.3043,
+    "angleSpan": 3.7871,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-523",
+    "distance": 14.3498,
+    "length": 0.281,
+    "angle": 22.8408,
+    "angleSpan": 1.9319,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-524",
+    "distance": 135.7631,
+    "length": 0.4231,
+    "angle": 84.4614,
+    "angleSpan": 4.2551,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-525",
+    "distance": 703.813,
+    "length": 0.1236,
+    "angle": 126.8977,
+    "angleSpan": 1.4228,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-526",
+    "distance": 863.7615,
+    "length": 0.4666,
+    "angle": 6.0962,
+    "angleSpan": 3.5715,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-527",
+    "distance": 683.0292,
+    "length": 0.228,
+    "angle": 30.7745,
+    "angleSpan": 4.2335,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-528",
+    "distance": 466.4881,
+    "length": 0.1144,
+    "angle": 247.2336,
+    "angleSpan": 4.5186,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-529",
+    "distance": 120.0955,
+    "length": 0.2322,
+    "angle": 140.3923,
+    "angleSpan": 1.0304,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-530",
+    "distance": 204.9279,
+    "length": 0.1026,
+    "angle": 306.1296,
+    "angleSpan": 4.853,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-531",
+    "distance": 297.2101,
+    "length": 0.1212,
+    "angle": 126.455,
+    "angleSpan": 1.5122,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-532",
+    "distance": 700.4998,
+    "length": 0.4898,
+    "angle": 341.4383,
+    "angleSpan": 3.81,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-533",
+    "distance": 889.7251,
+    "length": 0.2255,
+    "angle": 275.7304,
+    "angleSpan": 3.0396,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-534",
+    "distance": 927.7229,
+    "length": 0.2712,
+    "angle": 337.2973,
+    "angleSpan": 1.6243,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-535",
+    "distance": 435.7838,
+    "length": 0.2422,
+    "angle": 236.3381,
+    "angleSpan": 4.832,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-536",
+    "distance": 311.9262,
+    "length": 0.1758,
+    "angle": 59.0615,
+    "angleSpan": 4.3884,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-537",
+    "distance": 997.8058,
+    "length": 0.2955,
+    "angle": 166.5704,
+    "angleSpan": 1.027,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-538",
+    "distance": 326.6205,
+    "length": 0.3542,
+    "angle": 214.4289,
+    "angleSpan": 3.8518,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-539",
+    "distance": 493.7269,
+    "length": 0.1141,
+    "angle": 319.9179,
+    "angleSpan": 2.3924,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-540",
+    "distance": 351.7466,
+    "length": 0.1272,
+    "angle": 127.9666,
+    "angleSpan": 1.2524,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-541",
+    "distance": 256.6737,
+    "length": 0.3296,
+    "angle": 28.5444,
+    "angleSpan": 2.8429,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-542",
+    "distance": 633.9094,
+    "length": 0.4754,
+    "angle": 205.0351,
+    "angleSpan": 2.11,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-543",
+    "distance": 534.081,
+    "length": 0.2929,
+    "angle": 79.9435,
+    "angleSpan": 1.3096,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-544",
+    "distance": 416.7963,
+    "length": 0.1184,
+    "angle": 161.0593,
+    "angleSpan": 2.8866,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-545",
+    "distance": 328.8045,
+    "length": 0.3019,
+    "angle": 99.478,
+    "angleSpan": 3.5854,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-546",
+    "distance": 523.0823,
+    "length": 0.218,
+    "angle": 187.7091,
+    "angleSpan": 1.5104,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-547",
+    "distance": 953.6339,
+    "length": 0.4379,
+    "angle": 46.8701,
+    "angleSpan": 3.02,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-548",
+    "distance": 916.9795,
+    "length": 0.3607,
+    "angle": 281.648,
+    "angleSpan": 2.9196,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-549",
+    "distance": 754.9316,
+    "length": 0.4444,
+    "angle": 95.2251,
+    "angleSpan": 4.7164,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-550",
+    "distance": 267.8095,
+    "length": 0.2726,
+    "angle": 339.0853,
+    "angleSpan": 1.6331,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-551",
+    "distance": 902.9064,
+    "length": 0.2137,
+    "angle": 125.2871,
+    "angleSpan": 2.5821,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-552",
+    "distance": 979.2575,
+    "length": 0.4818,
+    "angle": 53.1254,
+    "angleSpan": 4.8196,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-553",
+    "distance": 100.3673,
+    "length": 0.23,
+    "angle": 340.374,
+    "angleSpan": 4.8461,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-554",
+    "distance": 403.2125,
+    "length": 0.2053,
+    "angle": 23.9017,
+    "angleSpan": 2.8961,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-555",
+    "distance": 622.3378,
+    "length": 0.2002,
+    "angle": 36.5674,
+    "angleSpan": 1.732,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-556",
+    "distance": 60.3556,
+    "length": 0.206,
+    "angle": 213.6635,
+    "angleSpan": 4.9012,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-557",
+    "distance": 568.813,
+    "length": 0.3038,
+    "angle": 33.7569,
+    "angleSpan": 4.2198,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-558",
+    "distance": 597.7737,
+    "length": 0.1718,
+    "angle": 51.0027,
+    "angleSpan": 4.3221,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-559",
+    "distance": 767.6434,
+    "length": 0.4917,
+    "angle": 14.1522,
+    "angleSpan": 1.2441,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-560",
+    "distance": 794.5432,
+    "length": 0.1886,
+    "angle": 319.9745,
+    "angleSpan": 4.3989,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-561",
+    "distance": 200.1702,
+    "length": 0.2984,
+    "angle": 52.0817,
+    "angleSpan": 4.1506,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-562",
+    "distance": 800.8004,
+    "length": 0.1997,
+    "angle": 125.4916,
+    "angleSpan": 4.0911,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-563",
+    "distance": 379.8601,
+    "length": 0.3289,
+    "angle": 176.1813,
+    "angleSpan": 2.039,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-564",
+    "distance": 5.0617,
+    "length": 0.4273,
+    "angle": 177.2188,
+    "angleSpan": 1.6006,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-565",
+    "distance": 260.4565,
+    "length": 0.3454,
+    "angle": 164.3229,
+    "angleSpan": 1.4873,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-566",
+    "distance": 582.3721,
+    "length": 0.4072,
+    "angle": 329.5697,
+    "angleSpan": 3.1572,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-567",
+    "distance": 160.6034,
+    "length": 0.1437,
+    "angle": 288.8507,
+    "angleSpan": 1.459,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-568",
+    "distance": 423.73,
+    "length": 0.3045,
+    "angle": 302.397,
+    "angleSpan": 1.1784,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-569",
+    "distance": 246.8534,
+    "length": 0.1564,
+    "angle": 258.3098,
+    "angleSpan": 3.7956,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-570",
+    "distance": 273.3354,
+    "length": 0.1155,
+    "angle": 286.7104,
+    "angleSpan": 1.2921,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-571",
+    "distance": 288.9813,
+    "length": 0.3998,
+    "angle": 254.0461,
+    "angleSpan": 3.2828,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-572",
+    "distance": 742.1205,
+    "length": 0.4353,
+    "angle": 47.3053,
+    "angleSpan": 4.4164,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-573",
+    "distance": 875.0072,
+    "length": 0.4939,
+    "angle": 294.4527,
+    "angleSpan": 4.5694,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-574",
+    "distance": 565.2189,
+    "length": 0.1657,
+    "angle": 176.4194,
+    "angleSpan": 2.4214,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-575",
+    "distance": 155.6021,
+    "length": 0.3828,
+    "angle": 37.8623,
+    "angleSpan": 2.3021,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-576",
+    "distance": 533.7128,
+    "length": 0.1582,
+    "angle": 39.53,
+    "angleSpan": 1.541,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-577",
+    "distance": 780.9244,
+    "length": 0.4375,
+    "angle": 138.0274,
+    "angleSpan": 4.5783,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-578",
+    "distance": 446.2975,
+    "length": 0.3405,
+    "angle": 259.3006,
+    "angleSpan": 1.1647,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-579",
+    "distance": 289.4562,
+    "length": 0.3932,
+    "angle": 97.7689,
+    "angleSpan": 2.2743,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-580",
+    "distance": 414.6622,
+    "length": 0.3831,
+    "angle": 179.9328,
+    "angleSpan": 4.1737,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-581",
+    "distance": 780.2922,
+    "length": 0.3862,
+    "angle": 26.2956,
+    "angleSpan": 2.726,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-582",
+    "distance": 182.1413,
+    "length": 0.1203,
+    "angle": 198.4602,
+    "angleSpan": 4.0116,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-583",
+    "distance": 629.8124,
+    "length": 0.2943,
+    "angle": 225.4633,
+    "angleSpan": 2.519,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-584",
+    "distance": 489.9897,
+    "length": 0.1979,
+    "angle": 301.716,
+    "angleSpan": 3.8662,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-585",
+    "distance": 839.2649,
+    "length": 0.1553,
+    "angle": 42.3562,
+    "angleSpan": 1.4086,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-586",
+    "distance": 879.1014,
+    "length": 0.2749,
+    "angle": 154.0785,
+    "angleSpan": 2.9705,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-587",
+    "distance": 25.8914,
+    "length": 0.3462,
+    "angle": 192.1999,
+    "angleSpan": 3.3832,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-588",
+    "distance": 706.5847,
+    "length": 0.2117,
+    "angle": 51.8973,
+    "angleSpan": 1.9698,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-589",
+    "distance": 890.4775,
+    "length": 0.2687,
+    "angle": 336.3459,
+    "angleSpan": 4.2551,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-590",
+    "distance": 658.0769,
+    "length": 0.3907,
+    "angle": 82.8706,
+    "angleSpan": 4.2432,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-591",
+    "distance": 557.1667,
+    "length": 0.2207,
+    "angle": 41.6729,
+    "angleSpan": 4.7627,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-592",
+    "distance": 660.2378,
+    "length": 0.2439,
+    "angle": 40.3046,
+    "angleSpan": 4.7235,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-593",
+    "distance": 750.4166,
+    "length": 0.1615,
+    "angle": 302.7757,
+    "angleSpan": 3.6405,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-594",
+    "distance": 89.5596,
+    "length": 0.1628,
+    "angle": 180.9886,
+    "angleSpan": 4.1474,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-595",
+    "distance": 344.43,
+    "length": 0.4751,
+    "angle": 325.4189,
+    "angleSpan": 4.8282,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-596",
+    "distance": 901.918,
+    "length": 0.2961,
+    "angle": 210.0635,
+    "angleSpan": 2.1795,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-597",
+    "distance": 642.5719,
+    "length": 0.4141,
+    "angle": 148.9103,
+    "angleSpan": 3.2877,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-598",
+    "distance": 909.6523,
+    "length": 0.1311,
+    "angle": 190.2258,
+    "angleSpan": 2.8572,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-599",
+    "distance": 592.2579,
+    "length": 0.4699,
+    "angle": 217.3724,
+    "angleSpan": 1.687,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-600",
+    "distance": 40.0022,
+    "length": 0.3281,
+    "angle": 330.8233,
+    "angleSpan": 3.8688,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-601",
+    "distance": 151.6199,
+    "length": 0.1278,
+    "angle": 54.5333,
+    "angleSpan": 2.7022,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-602",
+    "distance": 648.7434,
+    "length": 0.4359,
+    "angle": 119.061,
+    "angleSpan": 2.3621,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-603",
+    "distance": 63.2763,
+    "length": 0.4173,
+    "angle": 249.9776,
+    "angleSpan": 4.3603,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-604",
+    "distance": 329.6539,
+    "length": 0.1995,
+    "angle": 284.2032,
+    "angleSpan": 2.1447,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-605",
+    "distance": 548.7138,
+    "length": 0.1559,
+    "angle": 27.1411,
+    "angleSpan": 2.1411,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-606",
+    "distance": 729.3559,
+    "length": 0.1032,
+    "angle": 268.0644,
+    "angleSpan": 2.3064,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-607",
+    "distance": 974.1773,
+    "length": 0.2497,
+    "angle": 197.313,
+    "angleSpan": 3.7628,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-608",
+    "distance": 487.2765,
+    "length": 0.1477,
+    "angle": 282.5549,
+    "angleSpan": 4.9068,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-609",
+    "distance": 572.2593,
+    "length": 0.3407,
+    "angle": 33.8888,
+    "angleSpan": 2.1414,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-610",
+    "distance": 881.0649,
+    "length": 0.121,
+    "angle": 294.1689,
+    "angleSpan": 4.0839,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-611",
+    "distance": 234.35,
+    "length": 0.45,
+    "angle": 233.5283,
+    "angleSpan": 4.7599,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-612",
+    "distance": 75.4986,
+    "length": 0.127,
+    "angle": 105.9587,
+    "angleSpan": 1.7852,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-613",
+    "distance": 892.7091,
+    "length": 0.4314,
+    "angle": 293.1229,
+    "angleSpan": 3.1124,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-614",
+    "distance": 503.0771,
+    "length": 0.322,
+    "angle": 238.9124,
+    "angleSpan": 4.8097,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-615",
+    "distance": 534.1995,
+    "length": 0.3249,
+    "angle": 119.6258,
+    "angleSpan": 3.1859,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-616",
+    "distance": 453.9544,
+    "length": 0.1396,
+    "angle": 193.0122,
+    "angleSpan": 1.112,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-617",
+    "distance": 898.4071,
+    "length": 0.1435,
+    "angle": 293.2367,
+    "angleSpan": 2.1567,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-618",
+    "distance": 308.022,
+    "length": 0.2459,
+    "angle": 71.9633,
+    "angleSpan": 4.3339,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-619",
+    "distance": 189.741,
+    "length": 0.323,
+    "angle": 333.4455,
+    "angleSpan": 4.0802,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-620",
+    "distance": 735.6815,
+    "length": 0.3939,
+    "angle": 332.9378,
+    "angleSpan": 4.3136,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-621",
+    "distance": 200.9528,
+    "length": 0.1006,
+    "angle": 330.0481,
+    "angleSpan": 4.7569,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-622",
+    "distance": 899.3826,
+    "length": 0.4031,
+    "angle": 165.6058,
+    "angleSpan": 3.3209,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-623",
+    "distance": 528.1983,
+    "length": 0.246,
+    "angle": 291.5293,
+    "angleSpan": 4.3233,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-624",
+    "distance": 63.1616,
+    "length": 0.3665,
+    "angle": 330.1626,
+    "angleSpan": 1.6551,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-625",
+    "distance": 299.9734,
+    "length": 0.2054,
+    "angle": 264.2738,
+    "angleSpan": 3.1095,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-626",
+    "distance": 597.3226,
+    "length": 0.2848,
+    "angle": 338.9588,
+    "angleSpan": 2.7969,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-627",
+    "distance": 520.3571,
+    "length": 0.1229,
+    "angle": 58.4831,
+    "angleSpan": 3.7706,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-628",
+    "distance": 977.8502,
+    "length": 0.3616,
+    "angle": 252.1591,
+    "angleSpan": 2.6568,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-629",
+    "distance": 841.9295,
+    "length": 0.2477,
+    "angle": 130.0543,
+    "angleSpan": 3.9936,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-630",
+    "distance": 359.5581,
+    "length": 0.3757,
+    "angle": 101.9507,
+    "angleSpan": 4.6271,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-631",
+    "distance": 814.6555,
+    "length": 0.3326,
+    "angle": 42.2892,
+    "angleSpan": 4.4704,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-632",
+    "distance": 454.4716,
+    "length": 0.274,
+    "angle": 197.1278,
+    "angleSpan": 4.2085,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-633",
+    "distance": 954.8413,
+    "length": 0.4152,
+    "angle": 130.1932,
+    "angleSpan": 1.7278,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-634",
+    "distance": 361.2525,
+    "length": 0.1156,
+    "angle": 318.1831,
+    "angleSpan": 3.2783,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-635",
+    "distance": 353.439,
+    "length": 0.3094,
+    "angle": 138.1667,
+    "angleSpan": 1.4132,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-636",
+    "distance": 932.0027,
+    "length": 0.303,
+    "angle": 73.178,
+    "angleSpan": 3.8862,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-637",
+    "distance": 307.4204,
+    "length": 0.2548,
+    "angle": 7.6391,
+    "angleSpan": 2.4462,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-638",
+    "distance": 401.972,
+    "length": 0.178,
+    "angle": 148.9617,
+    "angleSpan": 2.8162,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-639",
+    "distance": 418.1979,
+    "length": 0.4656,
+    "angle": 18.5137,
+    "angleSpan": 2.6503,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-640",
+    "distance": 471.8522,
+    "length": 0.2737,
+    "angle": 278.8309,
+    "angleSpan": 3.9314,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-641",
+    "distance": 465.4211,
+    "length": 0.1037,
+    "angle": 284.7327,
+    "angleSpan": 2.9915,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-642",
+    "distance": 428.9782,
+    "length": 0.4924,
+    "angle": 85.8984,
+    "angleSpan": 1.8582,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-643",
+    "distance": 246.981,
+    "length": 0.2725,
+    "angle": 308.7702,
+    "angleSpan": 3.3056,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-644",
+    "distance": 933.1787,
+    "length": 0.322,
+    "angle": 113.3753,
+    "angleSpan": 3.9015,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-645",
+    "distance": 944.7129,
+    "length": 0.4092,
+    "angle": 328.9396,
+    "angleSpan": 3.2881,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-646",
+    "distance": 300.6002,
+    "length": 0.3586,
+    "angle": 75.9042,
+    "angleSpan": 4.4548,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-647",
+    "distance": 142.1649,
+    "length": 0.2662,
+    "angle": 34.4389,
+    "angleSpan": 4.4378,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-648",
+    "distance": 505.1651,
+    "length": 0.212,
+    "angle": 55.1624,
+    "angleSpan": 2.4592,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-649",
+    "distance": 157.5025,
+    "length": 0.1017,
+    "angle": 238.5624,
+    "angleSpan": 4.9133,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-650",
+    "distance": 540.0424,
+    "length": 0.3632,
+    "angle": 15.3146,
+    "angleSpan": 3.0132,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-651",
+    "distance": 152.0358,
+    "length": 0.1796,
+    "angle": 94.0396,
+    "angleSpan": 2.3382,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-652",
+    "distance": 526.8491,
+    "length": 0.1315,
+    "angle": 255.7854,
+    "angleSpan": 4.4196,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-653",
+    "distance": 214.0079,
+    "length": 0.2823,
+    "angle": 178.6324,
+    "angleSpan": 2.6551,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-654",
+    "distance": 150.484,
+    "length": 0.2521,
+    "angle": 185.7144,
+    "angleSpan": 2.7039,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-655",
+    "distance": 778.8109,
+    "length": 0.2959,
+    "angle": 81.9759,
+    "angleSpan": 1.9876,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-656",
+    "distance": 267.9403,
+    "length": 0.4419,
+    "angle": 89.5626,
+    "angleSpan": 4.7638,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-657",
+    "distance": 257.1618,
+    "length": 0.3314,
+    "angle": 269.5889,
+    "angleSpan": 1.9463,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-658",
+    "distance": 875.2743,
+    "length": 0.1433,
+    "angle": 93.5614,
+    "angleSpan": 3.7791,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-659",
+    "distance": 783.411,
+    "length": 0.1704,
+    "angle": 136.0914,
+    "angleSpan": 1.4563,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-660",
+    "distance": 652.95,
+    "length": 0.4994,
+    "angle": 100.4512,
+    "angleSpan": 4.7398,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-661",
+    "distance": 13.8194,
+    "length": 0.3042,
+    "angle": 80.4526,
+    "angleSpan": 3.0414,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-662",
+    "distance": 917.7992,
+    "length": 0.2059,
+    "angle": 333.1101,
+    "angleSpan": 3.5981,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-663",
+    "distance": 272.3347,
+    "length": 0.1702,
+    "angle": 81.372,
+    "angleSpan": 1.5501,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-664",
+    "distance": 460.7453,
+    "length": 0.429,
+    "angle": 142.0695,
+    "angleSpan": 2.3554,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-665",
+    "distance": 889.2276,
+    "length": 0.1005,
+    "angle": 195.665,
+    "angleSpan": 4.987,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-666",
+    "distance": 393.3237,
+    "length": 0.1062,
+    "angle": 160.9153,
+    "angleSpan": 2.6179,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-667",
+    "distance": 984.5165,
+    "length": 0.1622,
+    "angle": 216.4295,
+    "angleSpan": 3.7964,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-668",
+    "distance": 29.8787,
+    "length": 0.3735,
+    "angle": 290.0009,
+    "angleSpan": 2.3859,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-669",
+    "distance": 924.6917,
+    "length": 0.215,
+    "angle": 349.7561,
+    "angleSpan": 2.0594,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-670",
+    "distance": 555.3958,
+    "length": 0.1587,
+    "angle": 1.6427,
+    "angleSpan": 3.7857,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-671",
+    "distance": 254.3431,
+    "length": 0.4983,
+    "angle": 181.2041,
+    "angleSpan": 4.9312,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-672",
+    "distance": 457.5906,
+    "length": 0.2484,
+    "angle": 33.5147,
+    "angleSpan": 4.9616,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-673",
+    "distance": 467.2203,
+    "length": 0.4849,
+    "angle": 103.8051,
+    "angleSpan": 4.3777,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-674",
+    "distance": 667.3684,
+    "length": 0.1563,
+    "angle": 229.4253,
+    "angleSpan": 3.519,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-675",
+    "distance": 650.7368,
+    "length": 0.2858,
+    "angle": 332.4585,
+    "angleSpan": 4.393,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-676",
+    "distance": 910.8887,
+    "length": 0.1615,
+    "angle": 62.4132,
+    "angleSpan": 3.4358,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-677",
+    "distance": 388.7167,
+    "length": 0.3775,
+    "angle": 298.9184,
+    "angleSpan": 4.4117,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-678",
+    "distance": 479.1224,
+    "length": 0.1549,
+    "angle": 317.6494,
+    "angleSpan": 1.1767,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-679",
+    "distance": 934.9066,
+    "length": 0.2678,
+    "angle": 254.8717,
+    "angleSpan": 3.8922,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-680",
+    "distance": 631.4844,
+    "length": 0.1789,
+    "angle": 260.5985,
+    "angleSpan": 2.3367,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-681",
+    "distance": 912.1878,
+    "length": 0.4989,
+    "angle": 159.2964,
+    "angleSpan": 4.5784,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-682",
+    "distance": 322.1865,
+    "length": 0.1474,
+    "angle": 138.7464,
+    "angleSpan": 4.3167,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-683",
+    "distance": 279.8256,
+    "length": 0.1301,
+    "angle": 142.5923,
+    "angleSpan": 3.4876,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-684",
+    "distance": 620.6337,
+    "length": 0.4094,
+    "angle": 1.5279,
+    "angleSpan": 4.9783,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-685",
+    "distance": 762.5098,
+    "length": 0.3576,
+    "angle": 57.9042,
+    "angleSpan": 3.4223,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-686",
+    "distance": 928.9727,
+    "length": 0.1946,
+    "angle": 318.2677,
+    "angleSpan": 3.8088,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-687",
+    "distance": 172.0936,
+    "length": 0.1535,
+    "angle": 90.4841,
+    "angleSpan": 2.5352,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-688",
+    "distance": 936.7425,
+    "length": 0.3628,
+    "angle": 110.3687,
+    "angleSpan": 3.607,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-689",
+    "distance": 88.7923,
+    "length": 0.2764,
+    "angle": 349.3737,
+    "angleSpan": 3.8419,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-690",
+    "distance": 530.0017,
+    "length": 0.3988,
+    "angle": 34.5854,
+    "angleSpan": 4.693,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-691",
+    "distance": 627.1635,
+    "length": 0.4665,
+    "angle": 177.1032,
+    "angleSpan": 2.893,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-692",
+    "distance": 747.6764,
+    "length": 0.1725,
+    "angle": 19.9255,
+    "angleSpan": 4.5795,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-693",
+    "distance": 428.3179,
+    "length": 0.4087,
+    "angle": 134.6757,
+    "angleSpan": 1.2565,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-694",
+    "distance": 26.2197,
+    "length": 0.2131,
+    "angle": 318.4008,
+    "angleSpan": 2.6512,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-695",
+    "distance": 307.4054,
+    "length": 0.171,
+    "angle": 293.6871,
+    "angleSpan": 4.0074,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-696",
+    "distance": 775.4869,
+    "length": 0.3126,
+    "angle": 322.4419,
+    "angleSpan": 1.9272,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-697",
+    "distance": 831.7619,
+    "length": 0.2093,
+    "angle": 220.9089,
+    "angleSpan": 4.3136,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-698",
+    "distance": 677.7841,
+    "length": 0.2915,
+    "angle": 318.3802,
+    "angleSpan": 4.9887,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-699",
+    "distance": 879.8705,
+    "length": 0.4088,
+    "angle": 69.8755,
+    "angleSpan": 2.5771,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-700",
+    "distance": 709.1816,
+    "length": 0.1457,
+    "angle": 54.2766,
+    "angleSpan": 1.3997,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-701",
+    "distance": 629.8062,
+    "length": 0.3542,
+    "angle": 75.7254,
+    "angleSpan": 1.7425,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-702",
+    "distance": 804.2806,
+    "length": 0.1845,
+    "angle": 298.1916,
+    "angleSpan": 2.5856,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-703",
+    "distance": 833.6953,
+    "length": 0.4225,
+    "angle": 21.4061,
+    "angleSpan": 4.0599,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-704",
+    "distance": 800.4024,
+    "length": 0.4877,
+    "angle": 107.0128,
+    "angleSpan": 4.6924,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-705",
+    "distance": 125.3792,
+    "length": 0.3661,
+    "angle": 281.6803,
+    "angleSpan": 4.719,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-706",
+    "distance": 107.7845,
+    "length": 0.2483,
+    "angle": 150.6111,
+    "angleSpan": 4.2334,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-707",
+    "distance": 623.7483,
+    "length": 0.3238,
+    "angle": 225.9051,
+    "angleSpan": 4.9951,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-708",
+    "distance": 618.9536,
+    "length": 0.4891,
+    "angle": 139.6626,
+    "angleSpan": 2.9481,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-709",
+    "distance": 830.7596,
+    "length": 0.1438,
+    "angle": 196.4803,
+    "angleSpan": 1.9463,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-710",
+    "distance": 819.9832,
+    "length": 0.3058,
+    "angle": 48.0199,
+    "angleSpan": 1.4107,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-711",
+    "distance": 406.2527,
+    "length": 0.3934,
+    "angle": 113.7516,
+    "angleSpan": 4.4755,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-712",
+    "distance": 826.8473,
+    "length": 0.2189,
+    "angle": 38.2399,
+    "angleSpan": 3.2348,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-713",
+    "distance": 381.0445,
+    "length": 0.462,
+    "angle": 115.9044,
+    "angleSpan": 4.399,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-714",
+    "distance": 188.635,
+    "length": 0.1143,
+    "angle": 309.1867,
+    "angleSpan": 3.6264,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-715",
+    "distance": 409.7898,
+    "length": 0.1507,
+    "angle": 332.653,
+    "angleSpan": 2.2634,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-716",
+    "distance": 566.6379,
+    "length": 0.156,
+    "angle": 151.9859,
+    "angleSpan": 3.5699,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-717",
+    "distance": 973.3939,
+    "length": 0.1616,
+    "angle": 3.4292,
+    "angleSpan": 3.2576,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-718",
+    "distance": 304.2705,
+    "length": 0.1641,
+    "angle": 261.3891,
+    "angleSpan": 4.0656,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-719",
+    "distance": 511.8638,
+    "length": 0.2437,
+    "angle": 66.3186,
+    "angleSpan": 3.9913,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-720",
+    "distance": 502.4356,
+    "length": 0.2416,
+    "angle": 33.6845,
+    "angleSpan": 2.3942,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-721",
+    "distance": 946.4727,
+    "length": 0.2986,
+    "angle": 270.469,
+    "angleSpan": 1.7893,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-722",
+    "distance": 479.2239,
+    "length": 0.2674,
+    "angle": 252.0561,
+    "angleSpan": 1.217,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-723",
+    "distance": 402.6909,
+    "length": 0.4888,
+    "angle": 209.9386,
+    "angleSpan": 2.8377,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-724",
+    "distance": 371.3477,
+    "length": 0.1677,
+    "angle": 106.319,
+    "angleSpan": 3.3474,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-725",
+    "distance": 449.9131,
+    "length": 0.1423,
+    "angle": 209.774,
+    "angleSpan": 2.8497,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-726",
+    "distance": 223.4973,
+    "length": 0.1613,
+    "angle": 318.4846,
+    "angleSpan": 2.4773,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-727",
+    "distance": 471.8016,
+    "length": 0.1838,
+    "angle": 277.4382,
+    "angleSpan": 1.0701,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-728",
+    "distance": 201.2199,
+    "length": 0.1095,
+    "angle": 147.2061,
+    "angleSpan": 4.5999,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-729",
+    "distance": 585.5299,
+    "length": 0.3253,
+    "angle": 136.0634,
+    "angleSpan": 2.3754,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-730",
+    "distance": 917.2934,
+    "length": 0.1396,
+    "angle": 298.94,
+    "angleSpan": 3.6977,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-731",
+    "distance": 201.078,
+    "length": 0.414,
+    "angle": 63.581,
+    "angleSpan": 3.7116,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-732",
+    "distance": 358.3291,
+    "length": 0.3841,
+    "angle": 316.6396,
+    "angleSpan": 2.0613,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-733",
+    "distance": 580.6509,
+    "length": 0.2678,
+    "angle": 241.7067,
+    "angleSpan": 2.6195,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-734",
+    "distance": 618.5649,
+    "length": 0.3431,
+    "angle": 40.4163,
+    "angleSpan": 1.896,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-735",
+    "distance": 955.1821,
+    "length": 0.3586,
+    "angle": 265.3391,
+    "angleSpan": 4.3254,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-736",
+    "distance": 70.0184,
+    "length": 0.3736,
+    "angle": 44.0281,
+    "angleSpan": 1.9557,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-737",
+    "distance": 370.7703,
+    "length": 0.3746,
+    "angle": 241.9809,
+    "angleSpan": 2.7764,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-738",
+    "distance": 294.4233,
+    "length": 0.3328,
+    "angle": 109.9664,
+    "angleSpan": 1.3878,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-739",
+    "distance": 307.4898,
+    "length": 0.3753,
+    "angle": 108.417,
+    "angleSpan": 2.8686,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-740",
+    "distance": 900.2057,
+    "length": 0.4689,
+    "angle": 47.7728,
+    "angleSpan": 3.8998,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-741",
+    "distance": 804.2221,
+    "length": 0.293,
+    "angle": 148.2922,
+    "angleSpan": 3.4824,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-742",
+    "distance": 452.7903,
+    "length": 0.1096,
+    "angle": 316.5782,
+    "angleSpan": 3.3779,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-743",
+    "distance": 233.6106,
+    "length": 0.3661,
+    "angle": 300.1762,
+    "angleSpan": 4.1026,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-744",
+    "distance": 896.531,
+    "length": 0.2287,
+    "angle": 188.2245,
+    "angleSpan": 1.9294,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-745",
+    "distance": 309.3346,
+    "length": 0.1871,
+    "angle": 142.2328,
+    "angleSpan": 1.6028,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-746",
+    "distance": 651.409,
+    "length": 0.3956,
+    "angle": 58.2787,
+    "angleSpan": 4.4625,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-747",
+    "distance": 935.1556,
+    "length": 0.1817,
+    "angle": 319.302,
+    "angleSpan": 3.8071,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-748",
+    "distance": 954.3768,
+    "length": 0.3104,
+    "angle": 245.2893,
+    "angleSpan": 4.8767,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-749",
+    "distance": 410.178,
+    "length": 0.3433,
+    "angle": 317.4361,
+    "angleSpan": 3.172,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-750",
+    "distance": 461.6986,
+    "length": 0.3146,
+    "angle": 257.6742,
+    "angleSpan": 3.9969,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-751",
+    "distance": 371.62,
+    "length": 0.1844,
+    "angle": 332.5839,
+    "angleSpan": 4.8209,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-752",
+    "distance": 399.046,
+    "length": 0.1473,
+    "angle": 126.9769,
+    "angleSpan": 4.9085,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-753",
+    "distance": 289.7228,
+    "length": 0.1357,
+    "angle": 183.4037,
+    "angleSpan": 2.9114,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-754",
+    "distance": 326.6336,
+    "length": 0.4752,
+    "angle": 158.4264,
+    "angleSpan": 3.4693,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-755",
+    "distance": 199.5966,
+    "length": 0.1504,
+    "angle": 270.1129,
+    "angleSpan": 3.1396,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-756",
+    "distance": 404.1665,
+    "length": 0.1873,
+    "angle": 283.3348,
+    "angleSpan": 3.3022,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-757",
+    "distance": 915.3496,
+    "length": 0.4946,
+    "angle": 337.4106,
+    "angleSpan": 3.0643,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-758",
+    "distance": 994.1451,
+    "length": 0.3452,
+    "angle": 198.8361,
+    "angleSpan": 2.3402,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-759",
+    "distance": 600.6181,
+    "length": 0.1899,
+    "angle": 251.9033,
+    "angleSpan": 2.61,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-760",
+    "distance": 893.3902,
+    "length": 0.4712,
+    "angle": 20.6187,
+    "angleSpan": 1.8335,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-761",
+    "distance": 14.6318,
+    "length": 0.251,
+    "angle": 139.6451,
+    "angleSpan": 2.6924,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-762",
+    "distance": 612.1124,
+    "length": 0.1484,
+    "angle": 245.5267,
+    "angleSpan": 3.527,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-763",
+    "distance": 600.2794,
+    "length": 0.3108,
+    "angle": 74.7199,
+    "angleSpan": 2.3301,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-764",
+    "distance": 332.5726,
+    "length": 0.1063,
+    "angle": 264.6521,
+    "angleSpan": 3.6513,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-765",
+    "distance": 767.1017,
+    "length": 0.4253,
+    "angle": 287.3208,
+    "angleSpan": 4.1571,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-766",
+    "distance": 491.0714,
+    "length": 0.4208,
+    "angle": 69.027,
+    "angleSpan": 1.67,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-767",
+    "distance": 345.8322,
+    "length": 0.3308,
+    "angle": 184.6773,
+    "angleSpan": 4.6919,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-768",
+    "distance": 519.727,
+    "length": 0.477,
+    "angle": 122.064,
+    "angleSpan": 4.6487,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-769",
+    "distance": 303.0713,
+    "length": 0.3708,
+    "angle": 56.2119,
+    "angleSpan": 3.2859,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-770",
+    "distance": 389.2764,
+    "length": 0.2962,
+    "angle": 254.7827,
+    "angleSpan": 3.1308,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-771",
+    "distance": 146.1073,
+    "length": 0.1969,
+    "angle": 54.0928,
+    "angleSpan": 4.9196,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-772",
+    "distance": 203.6228,
+    "length": 0.4057,
+    "angle": 96.1077,
+    "angleSpan": 3.4334,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-773",
+    "distance": 416.0358,
+    "length": 0.3976,
+    "angle": 325.9643,
+    "angleSpan": 3.9444,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-774",
+    "distance": 78.2418,
+    "length": 0.3613,
+    "angle": 167.9077,
+    "angleSpan": 3.1909,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-775",
+    "distance": 986.379,
+    "length": 0.4003,
+    "angle": 72.646,
+    "angleSpan": 4.3463,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-776",
+    "distance": 607.425,
+    "length": 0.1827,
+    "angle": 164.5254,
+    "angleSpan": 2.2459,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-777",
+    "distance": 767.1012,
+    "length": 0.2039,
+    "angle": 42.0494,
+    "angleSpan": 2.4439,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-778",
+    "distance": 194.0245,
+    "length": 0.4098,
+    "angle": 62.102,
+    "angleSpan": 3.0752,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-779",
+    "distance": 245.8392,
+    "length": 0.1382,
+    "angle": 334.9152,
+    "angleSpan": 4.888,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-780",
+    "distance": 373.4995,
+    "length": 0.4511,
+    "angle": 26.661,
+    "angleSpan": 2.3396,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-781",
+    "distance": 918.5055,
+    "length": 0.3289,
+    "angle": 26.4489,
+    "angleSpan": 1.8486,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-782",
+    "distance": 943.5718,
+    "length": 0.2305,
+    "angle": 273.5904,
+    "angleSpan": 1.8943,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-783",
+    "distance": 742.7485,
+    "length": 0.2861,
+    "angle": 273.272,
+    "angleSpan": 1.5549,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-784",
+    "distance": 297.7859,
+    "length": 0.4328,
+    "angle": 41.4066,
+    "angleSpan": 1.2392,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-785",
+    "distance": 903.3145,
+    "length": 0.1384,
+    "angle": 217.9054,
+    "angleSpan": 1.8257,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-786",
+    "distance": 41.6599,
+    "length": 0.2363,
+    "angle": 38.5407,
+    "angleSpan": 4.7599,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-787",
+    "distance": 532.4329,
+    "length": 0.2551,
+    "angle": 285.8516,
+    "angleSpan": 3.6254,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-788",
+    "distance": 692.084,
+    "length": 0.3449,
+    "angle": 291.1827,
+    "angleSpan": 1.5075,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-789",
+    "distance": 425.8637,
+    "length": 0.2455,
+    "angle": 343.6846,
+    "angleSpan": 1.5044,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-790",
+    "distance": 478.9923,
+    "length": 0.1205,
+    "angle": 340.9617,
+    "angleSpan": 1.8111,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-791",
+    "distance": 257.7098,
+    "length": 0.4808,
+    "angle": 1.7773,
+    "angleSpan": 3.9509,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-792",
+    "distance": 310.5747,
+    "length": 0.1109,
+    "angle": 302.7445,
+    "angleSpan": 3.7154,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-793",
+    "distance": 834.1578,
+    "length": 0.1255,
+    "angle": 349.7702,
+    "angleSpan": 3.6392,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-794",
+    "distance": 929.1949,
+    "length": 0.4018,
+    "angle": 216.9903,
+    "angleSpan": 3.8235,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-795",
+    "distance": 477.1021,
+    "length": 0.2781,
+    "angle": 81.3151,
+    "angleSpan": 3.2387,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-796",
+    "distance": 933.9437,
+    "length": 0.2498,
+    "angle": 141.9879,
+    "angleSpan": 1.9033,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-797",
+    "distance": 73.4811,
+    "length": 0.1333,
+    "angle": 30.2721,
+    "angleSpan": 3.3874,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-798",
+    "distance": 527.4769,
+    "length": 0.1629,
+    "angle": 152.8103,
+    "angleSpan": 2.2672,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-799",
+    "distance": 831.4263,
+    "length": 0.4797,
+    "angle": 286.6109,
+    "angleSpan": 4.6472,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-800",
+    "distance": 444.8917,
+    "length": 0.4912,
+    "angle": 188.322,
+    "angleSpan": 3.1091,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-801",
+    "distance": 862.7773,
+    "length": 0.3098,
+    "angle": 249.4335,
+    "angleSpan": 4.7419,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-802",
+    "distance": 28.5318,
+    "length": 0.3122,
+    "angle": 224.9003,
+    "angleSpan": 2.1963,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-803",
+    "distance": 908.5814,
+    "length": 0.2402,
+    "angle": 276.4527,
+    "angleSpan": 3.42,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-804",
+    "distance": 749.159,
+    "length": 0.317,
+    "angle": 225.4685,
+    "angleSpan": 3.9271,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-805",
+    "distance": 497.2141,
+    "length": 0.3202,
+    "angle": 270.4084,
+    "angleSpan": 4.345,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-806",
+    "distance": 675.6393,
+    "length": 0.3526,
+    "angle": 174.8418,
+    "angleSpan": 1.2611,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-807",
+    "distance": 400.6217,
+    "length": 0.3612,
+    "angle": 1.8716,
+    "angleSpan": 2.5917,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-808",
+    "distance": 363.8986,
+    "length": 0.4716,
+    "angle": 235.7853,
+    "angleSpan": 1.7534,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-809",
+    "distance": 891.5163,
+    "length": 0.4322,
+    "angle": 291.3134,
+    "angleSpan": 1.9122,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-810",
+    "distance": 44.2824,
+    "length": 0.4759,
+    "angle": 107.6361,
+    "angleSpan": 3.9255,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-811",
+    "distance": 813.6997,
+    "length": 0.4741,
+    "angle": 278.1703,
+    "angleSpan": 1.1289,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-812",
+    "distance": 105.1487,
+    "length": 0.194,
+    "angle": 130.151,
+    "angleSpan": 3.0415,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-813",
+    "distance": 533.6034,
+    "length": 0.4505,
+    "angle": 244.075,
+    "angleSpan": 4.7608,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-814",
+    "distance": 903.3588,
+    "length": 0.1937,
+    "angle": 33.2155,
+    "angleSpan": 2.12,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-815",
+    "distance": 85.2288,
+    "length": 0.1962,
+    "angle": 88.4729,
+    "angleSpan": 2.4142,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-816",
+    "distance": 674.1446,
+    "length": 0.2917,
+    "angle": 196.7963,
+    "angleSpan": 3.8317,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-817",
+    "distance": 373.9829,
+    "length": 0.3309,
+    "angle": 218.2734,
+    "angleSpan": 4.433,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-818",
+    "distance": 607.6764,
+    "length": 0.4021,
+    "angle": 294.458,
+    "angleSpan": 1.1964,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-819",
+    "distance": 998.2979,
+    "length": 0.4622,
+    "angle": 246.4928,
+    "angleSpan": 2.838,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-820",
+    "distance": 195.5786,
+    "length": 0.1405,
+    "angle": 117.4339,
+    "angleSpan": 4.6684,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-821",
+    "distance": 950.6018,
+    "length": 0.3536,
+    "angle": 174.9706,
+    "angleSpan": 2.2927,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-822",
+    "distance": 561.9893,
+    "length": 0.4746,
+    "angle": 53.0724,
+    "angleSpan": 1.439,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-823",
+    "distance": 552.1846,
+    "length": 0.3345,
+    "angle": 23.6216,
+    "angleSpan": 1.8533,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-824",
+    "distance": 916.4025,
+    "length": 0.1328,
+    "angle": 349.2116,
+    "angleSpan": 2.3863,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-825",
+    "distance": 75.3035,
+    "length": 0.3122,
+    "angle": 191.8575,
+    "angleSpan": 2.5183,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-826",
+    "distance": 392.926,
+    "length": 0.2317,
+    "angle": 72.7564,
+    "angleSpan": 4.8401,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-827",
+    "distance": 346.8279,
+    "length": 0.136,
+    "angle": 289.1908,
+    "angleSpan": 1.3095,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-828",
+    "distance": 882.3151,
+    "length": 0.3002,
+    "angle": 57.5474,
+    "angleSpan": 3.5404,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-829",
+    "distance": 456.7183,
+    "length": 0.1485,
+    "angle": 108.7674,
+    "angleSpan": 2.9909,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-830",
+    "distance": 931.3696,
+    "length": 0.3096,
+    "angle": 325.3451,
+    "angleSpan": 2.9965,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-831",
+    "distance": 209.3021,
+    "length": 0.4313,
+    "angle": 12.5315,
+    "angleSpan": 4.2293,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-832",
+    "distance": 404.4181,
+    "length": 0.3684,
+    "angle": 13.8122,
+    "angleSpan": 2.4571,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-833",
+    "distance": 354.9892,
+    "length": 0.2013,
+    "angle": 243.6445,
+    "angleSpan": 2.7086,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-834",
+    "distance": 743.6636,
+    "length": 0.3141,
+    "angle": 122.8153,
+    "angleSpan": 2.8744,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-835",
+    "distance": 753.543,
+    "length": 0.2726,
+    "angle": 237.3202,
+    "angleSpan": 1.3553,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-836",
+    "distance": 765.9651,
+    "length": 0.1939,
+    "angle": 285.3183,
+    "angleSpan": 1.501,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-837",
+    "distance": 468.6902,
+    "length": 0.4136,
+    "angle": 317.8107,
+    "angleSpan": 3.7807,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-838",
+    "distance": 311.8293,
+    "length": 0.1245,
+    "angle": 50.7365,
+    "angleSpan": 4.2364,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-839",
+    "distance": 843.6053,
+    "length": 0.4105,
+    "angle": 287.0532,
+    "angleSpan": 4.8768,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-840",
+    "distance": 770.5629,
+    "length": 0.1618,
+    "angle": 149.4889,
+    "angleSpan": 4.0689,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-841",
+    "distance": 586.615,
+    "length": 0.467,
+    "angle": 6.2846,
+    "angleSpan": 1.5192,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-842",
+    "distance": 536.9981,
+    "length": 0.1959,
+    "angle": 43.1616,
+    "angleSpan": 2.8394,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-843",
+    "distance": 601.5293,
+    "length": 0.3086,
+    "angle": 100.9515,
+    "angleSpan": 4.7739,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-844",
+    "distance": 449.1645,
+    "length": 0.1156,
+    "angle": 298.1426,
+    "angleSpan": 1.9363,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-845",
+    "distance": 598.9424,
+    "length": 0.2762,
+    "angle": 118.386,
+    "angleSpan": 2.0703,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-846",
+    "distance": 949.1211,
+    "length": 0.4344,
+    "angle": 322.6409,
+    "angleSpan": 3.1283,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-847",
+    "distance": 344.6722,
+    "length": 0.2071,
+    "angle": 253.3716,
+    "angleSpan": 2.539,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-848",
+    "distance": 451.1722,
+    "length": 0.1828,
+    "angle": 251.9822,
+    "angleSpan": 4.7416,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-849",
+    "distance": 190.5276,
+    "length": 0.1285,
+    "angle": 264.3653,
+    "angleSpan": 1.5331,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-850",
+    "distance": 558.8701,
+    "length": 0.1441,
+    "angle": 270.565,
+    "angleSpan": 4.262,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-851",
+    "distance": 919.5175,
+    "length": 0.4659,
+    "angle": 18.9899,
+    "angleSpan": 1.4092,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-852",
+    "distance": 248.388,
+    "length": 0.1074,
+    "angle": 250.4339,
+    "angleSpan": 1.4555,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-853",
+    "distance": 619.4214,
+    "length": 0.2696,
+    "angle": 54.8947,
+    "angleSpan": 4.4028,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-854",
+    "distance": 884.3266,
+    "length": 0.2733,
+    "angle": 328.3744,
+    "angleSpan": 2.4916,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-855",
+    "distance": 741.6203,
+    "length": 0.1338,
+    "angle": 347.5801,
+    "angleSpan": 4.6342,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-856",
+    "distance": 855.0985,
+    "length": 0.3434,
+    "angle": 226.1392,
+    "angleSpan": 1.1064,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-857",
+    "distance": 183.3521,
+    "length": 0.224,
+    "angle": 291.5234,
+    "angleSpan": 3.4035,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-858",
+    "distance": 291.7622,
+    "length": 0.3686,
+    "angle": 124.0419,
+    "angleSpan": 1.1847,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-859",
+    "distance": 745.882,
+    "length": 0.2383,
+    "angle": 134.7643,
+    "angleSpan": 2.249,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-860",
+    "distance": 36.0379,
+    "length": 0.4965,
+    "angle": 50.4045,
+    "angleSpan": 3.6747,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-861",
+    "distance": 640.5307,
+    "length": 0.1082,
+    "angle": 5.458,
+    "angleSpan": 1.2282,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-862",
+    "distance": 938.783,
+    "length": 0.1995,
+    "angle": 301.8683,
+    "angleSpan": 2.0243,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-863",
+    "distance": 605.4062,
+    "length": 0.3461,
+    "angle": 172.1016,
+    "angleSpan": 3.6664,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-864",
+    "distance": 801.9434,
+    "length": 0.2753,
+    "angle": 61.2076,
+    "angleSpan": 2.8256,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-865",
+    "distance": 532.5193,
+    "length": 0.1244,
+    "angle": 330.0291,
+    "angleSpan": 1.508,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-866",
+    "distance": 365.5913,
+    "length": 0.1529,
+    "angle": 89.4516,
+    "angleSpan": 3.1011,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-867",
+    "distance": 711.8846,
+    "length": 0.4252,
+    "angle": 220.1277,
+    "angleSpan": 1.7662,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-868",
+    "distance": 167.854,
+    "length": 0.2914,
+    "angle": 18.8833,
+    "angleSpan": 4.4865,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-869",
+    "distance": 445.1322,
+    "length": 0.3557,
+    "angle": 107.9721,
+    "angleSpan": 1.1199,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-870",
+    "distance": 259.5001,
+    "length": 0.4677,
+    "angle": 98.1867,
+    "angleSpan": 3.0883,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-871",
+    "distance": 864.529,
+    "length": 0.4465,
+    "angle": 115.3111,
+    "angleSpan": 1.7657,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-872",
+    "distance": 700.9141,
+    "length": 0.2626,
+    "angle": 42.9811,
+    "angleSpan": 3.0764,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-873",
+    "distance": 684.735,
+    "length": 0.3172,
+    "angle": 138.26,
+    "angleSpan": 3.5329,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-874",
+    "distance": 980.0761,
+    "length": 0.3716,
+    "angle": 71.9473,
+    "angleSpan": 1.7609,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-875",
+    "distance": 748.5575,
+    "length": 0.2231,
+    "angle": 236.7231,
+    "angleSpan": 4.1044,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-876",
+    "distance": 225.8459,
+    "length": 0.4231,
+    "angle": 191.7652,
+    "angleSpan": 1.4734,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-877",
+    "distance": 88.8742,
+    "length": 0.4802,
+    "angle": 144.7627,
+    "angleSpan": 2.8654,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-878",
+    "distance": 382.6232,
+    "length": 0.1251,
+    "angle": 200.3892,
+    "angleSpan": 1.2054,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-879",
+    "distance": 47.48,
+    "length": 0.3319,
+    "angle": 194.9251,
+    "angleSpan": 2.0252,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-880",
+    "distance": 51.0755,
+    "length": 0.4935,
+    "angle": 286.9627,
+    "angleSpan": 2.6414,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-881",
+    "distance": 54.6496,
+    "length": 0.4408,
+    "angle": 233.8385,
+    "angleSpan": 4.1232,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-882",
+    "distance": 204.2264,
+    "length": 0.1015,
+    "angle": 10.7905,
+    "angleSpan": 1.7008,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-883",
+    "distance": 161.075,
+    "length": 0.1482,
+    "angle": 175.9903,
+    "angleSpan": 1.6993,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-884",
+    "distance": 276.3536,
+    "length": 0.1021,
+    "angle": 165.3672,
+    "angleSpan": 1.9203,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-885",
+    "distance": 408.9239,
+    "length": 0.1779,
+    "angle": 353.2444,
+    "angleSpan": 1.6847,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-886",
+    "distance": 192.7763,
+    "length": 0.2564,
+    "angle": 306.9403,
+    "angleSpan": 3.3133,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-887",
+    "distance": 424.6889,
+    "length": 0.3593,
+    "angle": 336.4021,
+    "angleSpan": 4.2324,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-888",
+    "distance": 429.4993,
+    "length": 0.441,
+    "angle": 291.7842,
+    "angleSpan": 1.1505,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-889",
+    "distance": 352.4007,
+    "length": 0.3501,
+    "angle": 248.7939,
+    "angleSpan": 2.1519,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-890",
+    "distance": 544.7396,
+    "length": 0.3355,
+    "angle": 302.8976,
+    "angleSpan": 1.0833,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-891",
+    "distance": 580.7624,
+    "length": 0.4623,
+    "angle": 301.185,
+    "angleSpan": 2.0049,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-892",
+    "distance": 58.613,
+    "length": 0.3079,
+    "angle": 109.7687,
+    "angleSpan": 1.3194,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-893",
+    "distance": 349.0252,
+    "length": 0.4223,
+    "angle": 121.8801,
+    "angleSpan": 2.3188,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-894",
+    "distance": 215.2941,
+    "length": 0.4577,
+    "angle": 104.9879,
+    "angleSpan": 1.2482,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-895",
+    "distance": 454.2461,
+    "length": 0.3465,
+    "angle": 6.4233,
+    "angleSpan": 1.9824,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-896",
+    "distance": 703.4678,
+    "length": 0.2368,
+    "angle": 157.6779,
+    "angleSpan": 1.006,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-897",
+    "distance": 332.6539,
+    "length": 0.3415,
+    "angle": 88.5587,
+    "angleSpan": 3.8795,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-898",
+    "distance": 568.2429,
+    "length": 0.3751,
+    "angle": 87.6445,
+    "angleSpan": 2.6441,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-899",
+    "distance": 123.1713,
+    "length": 0.3,
+    "angle": 204.0756,
+    "angleSpan": 1.5241,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-900",
+    "distance": 12.5974,
+    "length": 0.388,
+    "angle": 333.6362,
+    "angleSpan": 4.2203,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-901",
+    "distance": 248.0772,
+    "length": 0.2409,
+    "angle": 170.7165,
+    "angleSpan": 3.5855,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-902",
+    "distance": 562.7155,
+    "length": 0.1091,
+    "angle": 86.2522,
+    "angleSpan": 2.5839,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-903",
+    "distance": 617.9088,
+    "length": 0.4415,
+    "angle": 80.3291,
+    "angleSpan": 3.6714,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-904",
+    "distance": 99.4428,
+    "length": 0.1015,
+    "angle": 155.4071,
+    "angleSpan": 4.7917,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-905",
+    "distance": 966.1974,
+    "length": 0.3088,
+    "angle": 6.6467,
+    "angleSpan": 3.4978,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-906",
+    "distance": 880.13,
+    "length": 0.181,
+    "angle": 9.9225,
+    "angleSpan": 4.781,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-907",
+    "distance": 765.7237,
+    "length": 0.4303,
+    "angle": 61.0295,
+    "angleSpan": 1.4982,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-908",
+    "distance": 850.5487,
+    "length": 0.2692,
+    "angle": 139.8758,
+    "angleSpan": 2.6805,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-909",
+    "distance": 325.7892,
+    "length": 0.4291,
+    "angle": 266.1019,
+    "angleSpan": 4.6781,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-910",
+    "distance": 897.2327,
+    "length": 0.4596,
+    "angle": 318.4795,
+    "angleSpan": 2.0979,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-911",
+    "distance": 571.8883,
+    "length": 0.1319,
+    "angle": 161.8719,
+    "angleSpan": 1.4005,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-912",
+    "distance": 229.0887,
+    "length": 0.4528,
+    "angle": 122.5984,
+    "angleSpan": 3.2765,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-913",
+    "distance": 534.9057,
+    "length": 0.105,
+    "angle": 326.9676,
+    "angleSpan": 4.8926,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-914",
+    "distance": 447.4236,
+    "length": 0.1175,
+    "angle": 300.8131,
+    "angleSpan": 4.997,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-915",
+    "distance": 707.6404,
+    "length": 0.1387,
+    "angle": 331.9752,
+    "angleSpan": 1.2966,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-916",
+    "distance": 220.813,
+    "length": 0.3072,
+    "angle": 190.2037,
+    "angleSpan": 1.2009,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-917",
+    "distance": 975.3946,
+    "length": 0.2633,
+    "angle": 12.3226,
+    "angleSpan": 1.0507,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-918",
+    "distance": 311.9638,
+    "length": 0.2956,
+    "angle": 140.9776,
+    "angleSpan": 2.6015,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-919",
+    "distance": 504.0108,
+    "length": 0.2462,
+    "angle": 311.0846,
+    "angleSpan": 3.2684,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-920",
+    "distance": 403.9421,
+    "length": 0.1881,
+    "angle": 28.1356,
+    "angleSpan": 4.9005,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-921",
+    "distance": 46.4646,
+    "length": 0.1161,
+    "angle": 95.9054,
+    "angleSpan": 1.029,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-922",
+    "distance": 626.9214,
+    "length": 0.3076,
+    "angle": 316.5426,
+    "angleSpan": 3.1914,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-923",
+    "distance": 690.1887,
+    "length": 0.2699,
+    "angle": 29.0077,
+    "angleSpan": 3.9625,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-924",
+    "distance": 500.2341,
+    "length": 0.2511,
+    "angle": 67.3559,
+    "angleSpan": 4.0435,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-925",
+    "distance": 49.3065,
+    "length": 0.4532,
+    "angle": 65.022,
+    "angleSpan": 2.7074,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-926",
+    "distance": 819.0987,
+    "length": 0.3659,
+    "angle": 209.2362,
+    "angleSpan": 1.9485,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-927",
+    "distance": 141.0605,
+    "length": 0.1785,
+    "angle": 263.2329,
+    "angleSpan": 4.8851,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-928",
+    "distance": 706.0731,
+    "length": 0.3081,
+    "angle": 292.6284,
+    "angleSpan": 4.8105,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-929",
+    "distance": 417.9608,
+    "length": 0.2869,
+    "angle": 315.2721,
+    "angleSpan": 1.4904,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-930",
+    "distance": 422.4964,
+    "length": 0.2274,
+    "angle": 343.7521,
+    "angleSpan": 1.5929,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-931",
+    "distance": 213.9193,
+    "length": 0.3065,
+    "angle": 355.9728,
+    "angleSpan": 4.8867,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-932",
+    "distance": 863.9172,
+    "length": 0.3784,
+    "angle": 32.0109,
+    "angleSpan": 1.6784,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-933",
+    "distance": 38.9766,
+    "length": 0.4184,
+    "angle": 274.4515,
+    "angleSpan": 4.5486,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-934",
+    "distance": 951.9042,
+    "length": 0.2075,
+    "angle": 28.9665,
+    "angleSpan": 4.4415,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-935",
+    "distance": 678.5083,
+    "length": 0.1691,
+    "angle": 67.8469,
+    "angleSpan": 4.7948,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-936",
+    "distance": 150.3912,
+    "length": 0.3503,
+    "angle": 192.3114,
+    "angleSpan": 1.8571,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-937",
+    "distance": 854.3969,
+    "length": 0.4698,
+    "angle": 0.849,
+    "angleSpan": 3.0945,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-938",
+    "distance": 144.7621,
+    "length": 0.1213,
+    "angle": 25.3276,
+    "angleSpan": 3.5678,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-939",
+    "distance": 616.2423,
+    "length": 0.4319,
+    "angle": 142.4499,
+    "angleSpan": 1.2315,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-940",
+    "distance": 639.2246,
+    "length": 0.448,
+    "angle": 345.1214,
+    "angleSpan": 1.3622,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-941",
+    "distance": 341.3472,
+    "length": 0.2958,
+    "angle": 104.1272,
+    "angleSpan": 4.0177,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-942",
+    "distance": 21.0922,
+    "length": 0.2751,
+    "angle": 335.6394,
+    "angleSpan": 1.7897,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-943",
+    "distance": 316.2798,
+    "length": 0.3079,
+    "angle": 3.068,
+    "angleSpan": 1.9111,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-944",
+    "distance": 36.5554,
+    "length": 0.2728,
+    "angle": 211.9947,
+    "angleSpan": 3.9651,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-945",
+    "distance": 881.2661,
+    "length": 0.1824,
+    "angle": 18.3751,
+    "angleSpan": 2.3882,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-946",
+    "distance": 277.1209,
+    "length": 0.4354,
+    "angle": 207.3691,
+    "angleSpan": 2.2544,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-947",
+    "distance": 167.353,
+    "length": 0.4328,
+    "angle": 241.7985,
+    "angleSpan": 3.9641,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-948",
+    "distance": 561.8481,
+    "length": 0.2418,
+    "angle": 306.804,
+    "angleSpan": 4.7089,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-949",
+    "distance": 197.6911,
+    "length": 0.237,
+    "angle": 221.2752,
+    "angleSpan": 4.1248,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-950",
+    "distance": 607.6767,
+    "length": 0.1206,
+    "angle": 170.3312,
+    "angleSpan": 4.7014,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-951",
+    "distance": 35.4975,
+    "length": 0.1786,
+    "angle": 162.0096,
+    "angleSpan": 1.3716,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-952",
+    "distance": 290.0774,
+    "length": 0.4084,
+    "angle": 210.6504,
+    "angleSpan": 1.4292,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-953",
+    "distance": 440.7764,
+    "length": 0.2201,
+    "angle": 72.5127,
+    "angleSpan": 1.696,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-954",
+    "distance": 638.6741,
+    "length": 0.1413,
+    "angle": 283.5503,
+    "angleSpan": 4.9754,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-955",
+    "distance": 169.189,
+    "length": 0.4919,
+    "angle": 203.4004,
+    "angleSpan": 2.932,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-956",
+    "distance": 264.421,
+    "length": 0.4219,
+    "angle": 40.7021,
+    "angleSpan": 3.1352,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-957",
+    "distance": 800.9405,
+    "length": 0.368,
+    "angle": 150.2914,
+    "angleSpan": 1.8869,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-958",
+    "distance": 706.2891,
+    "length": 0.3762,
+    "angle": 184.6244,
+    "angleSpan": 1.3895,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-959",
+    "distance": 968.1132,
+    "length": 0.4644,
+    "angle": 258.6623,
+    "angleSpan": 2.6121,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-960",
+    "distance": 994.4648,
+    "length": 0.196,
+    "angle": 175.6362,
+    "angleSpan": 3.0298,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-961",
+    "distance": 798.3322,
+    "length": 0.1565,
+    "angle": 248.2976,
+    "angleSpan": 4.5947,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-962",
+    "distance": 464.4402,
+    "length": 0.1246,
+    "angle": 290.0923,
+    "angleSpan": 2.7372,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-963",
+    "distance": 174.1691,
+    "length": 0.2947,
+    "angle": 264.3196,
+    "angleSpan": 1.0302,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-964",
+    "distance": 16.0665,
+    "length": 0.285,
+    "angle": 316.1286,
+    "angleSpan": 1.3661,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-965",
+    "distance": 121.8386,
+    "length": 0.417,
+    "angle": 149.9774,
+    "angleSpan": 3.852,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-966",
+    "distance": 443.2807,
+    "length": 0.262,
+    "angle": 177.5439,
+    "angleSpan": 1.0139,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-967",
+    "distance": 767.8037,
+    "length": 0.4922,
+    "angle": 13.4219,
+    "angleSpan": 3.7146,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-968",
+    "distance": 100.5561,
+    "length": 0.2763,
+    "angle": 49.3201,
+    "angleSpan": 4.0054,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-969",
+    "distance": 884.2968,
+    "length": 0.2073,
+    "angle": 11.1654,
+    "angleSpan": 1.3664,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-970",
+    "distance": 228.1987,
+    "length": 0.3145,
+    "angle": 156.562,
+    "angleSpan": 3.3984,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-971",
+    "distance": 104.2898,
+    "length": 0.1016,
+    "angle": 306.4214,
+    "angleSpan": 4.3154,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-972",
+    "distance": 377.9332,
+    "length": 0.1992,
+    "angle": 216.9548,
+    "angleSpan": 4.7577,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-973",
+    "distance": 965.5148,
+    "length": 0.2618,
+    "angle": 296.9611,
+    "angleSpan": 4.406,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-974",
+    "distance": 135.9536,
+    "length": 0.1565,
+    "angle": 273.7143,
+    "angleSpan": 2.3647,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-975",
+    "distance": 875.9042,
+    "length": 0.2008,
+    "angle": 247.6775,
+    "angleSpan": 2.1646,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-976",
+    "distance": 90.1519,
+    "length": 0.3112,
+    "angle": 344.3023,
+    "angleSpan": 2.7349,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-977",
+    "distance": 5.8653,
+    "length": 0.2507,
+    "angle": 291.0687,
+    "angleSpan": 2.6546,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-978",
+    "distance": 901.6948,
+    "length": 0.3085,
+    "angle": 217.1641,
+    "angleSpan": 1.0884,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-979",
+    "distance": 490.3685,
+    "length": 0.4566,
+    "angle": 152.9251,
+    "angleSpan": 3.1874,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-980",
+    "distance": 52.3538,
+    "length": 0.2385,
+    "angle": 221.366,
+    "angleSpan": 4.9897,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-981",
+    "distance": 457.4227,
+    "length": 0.1794,
+    "angle": 175.1043,
+    "angleSpan": 4.5534,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-982",
+    "distance": 408.5526,
+    "length": 0.1285,
+    "angle": 17.8725,
+    "angleSpan": 1.3827,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-983",
+    "distance": 409.9067,
+    "length": 0.3982,
+    "angle": 1.9523,
+    "angleSpan": 3.7649,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-984",
+    "distance": 152.437,
+    "length": 0.4458,
+    "angle": 20.8529,
+    "angleSpan": 3.825,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-985",
+    "distance": 519.0365,
+    "length": 0.3916,
+    "angle": 152.9401,
+    "angleSpan": 3.9897,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-986",
+    "distance": 445.6834,
+    "length": 0.4287,
+    "angle": 96.7125,
+    "angleSpan": 3.624,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-987",
+    "distance": 461.3732,
+    "length": 0.1071,
+    "angle": 203.9767,
+    "angleSpan": 4.3722,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-988",
+    "distance": 505.7221,
+    "length": 0.1658,
+    "angle": 260.666,
+    "angleSpan": 1.2128,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-989",
+    "distance": 850.9998,
+    "length": 0.3132,
+    "angle": 40.9277,
+    "angleSpan": 4.0929,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-990",
+    "distance": 484.9038,
+    "length": 0.103,
+    "angle": 60.6882,
+    "angleSpan": 3.9841,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-991",
+    "distance": 993.899,
+    "length": 0.3249,
+    "angle": 258.3675,
+    "angleSpan": 1.5619,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-992",
+    "distance": 25.6723,
+    "length": 0.3718,
+    "angle": 189.4234,
+    "angleSpan": 2.166,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-993",
+    "distance": 133.3854,
+    "length": 0.2174,
+    "angle": 292.2,
+    "angleSpan": 2.8509,
+    "type": "RUSH"
+  },
+  {
+    "id": "anomaly-994",
+    "distance": 837.1003,
+    "length": 0.1448,
+    "angle": 159.7851,
+    "angleSpan": 3.4645,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-995",
+    "distance": 414.1251,
+    "length": 0.3457,
+    "angle": 59.555,
+    "angleSpan": 2.9345,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-996",
+    "distance": 403.9558,
+    "length": 0.2286,
+    "angle": 124.5386,
+    "angleSpan": 4.8639,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-997",
+    "distance": 272.3479,
+    "length": 0.382,
+    "angle": 182.3701,
+    "angleSpan": 1.0186,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-998",
+    "distance": 730.3143,
+    "length": 0.2629,
+    "angle": 163.6162,
+    "angleSpan": 1.0459,
+    "type": "MELO"
+  },
+  {
+    "id": "anomaly-999",
+    "distance": 971.848,
+    "length": 0.373,
+    "angle": 309.7048,
+    "angleSpan": 3.6646,
+    "type": "PITTING"
+  },
+  {
+    "id": "anomaly-1000",
+    "distance": 31.894,
+    "length": 0.4942,
+    "angle": 271.7587,
+    "angleSpan": 1.1239,
+    "type": "MELO"
+  }
+]

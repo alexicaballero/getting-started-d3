@@ -1,0 +1,18 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.viz {
+  width: 100%;
+  height: 600px; /* ALTO FIJO solicitado */
+  overflow: hidden;
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+svg {
+  display: block;
+}

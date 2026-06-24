@@ -1,1 +1,33 @@
-/* You can add global styles to this file, and also import other style files */
+.melo {
+  fill: #ff0000;
+}
+
+.rush {
+  fill: #00ff00;
+}
+
+.pitting {
+  fill: #0000ff;
+}
+
+.d3-tooltip {
+  position: absolute;
+  z-index: 20;
+  pointer-events: none;
+  min-width: 170px;
+  max-width: 240px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 10px 28px rgba(2, 6, 23, 0.36);
+  font-size: 12px;
+  line-height: 1.35;
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 120ms ease,
+    transform 120ms ease;
+  backdrop-filter: blur(2px);
+}
