@@ -1,1 +1,51 @@
-<div class="viz"></div>
+<div class="pipeline-viewer" [attr.data-legend-position]="legendPosition()">
+  <div class="viz" [style.height.px]="height()" [style.width]="vizWidthStyle()"></div>
+
+  @if (showLegend() && legendItems().length > 0) {
+    <aside class="legend" aria-label="Legend">
+      <h4 class="legend-title">Legend</h4>
+
+      @if (legendItems().some((item) => item.group === 'Anomalies')) {
+        <div class="legend-group">
+          <h5 class="legend-group-title">Anomalies</h5>
+          @for (
+            item of legendItems().filter((entry) => entry.group === 'Anomalies');
+            track item.key
+          ) {
+            <div class="legend-item">
+              <span
+                class="legend-swatch box"
+                [style.background-color]="item.color"
+                [class.soft-fill]="item.softFill"
+              ></span>
+              <span class="legend-label">{{ item.label }}</span>
+            </div>
+          }
+        </div>
+      }
+
+      @if (legendItems().some((item) => item.group === 'Components')) {
+        <div class="legend-group">
+          <h5 class="legend-group-title">Components</h5>
+          @for (
+            item of legendItems().filter((entry) => entry.group === 'Components');
+            track item.key
+          ) {
+            <div class="legend-item">
+              <span
+                class="legend-swatch"
+                [class.line]="item.symbol === 'line'"
+                [class.box]="item.symbol === 'box'"
+                [class.dashed]="item.dashed"
+                [class.soft-fill]="item.softFill"
+                [style.background-color]="item.symbol === 'box' ? item.color : null"
+                [style.border-top-color]="item.symbol === 'line' ? item.color : null"
+              ></span>
+              <span class="legend-label">{{ item.label }}</span>
+            </div>
+          }
+        </div>
+      }
+    </aside>
+  }
+</div>

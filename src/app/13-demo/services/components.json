@@ -1,0 +1,49 @@
+[
+  { "id": "comp-1", "kind": "line", "distance": 10, "type": "weld" },
+  { "id": "comp-2", "kind": "circumference", "distance": 30, "length": 5, "type": "flange" },
+  {
+    "id": "comp-3",
+    "kind": "box",
+    "distance": 60,
+    "length": 3,
+    "angle": 45,
+    "angleSpan": 90,
+    "type": "valve"
+  },
+  { "id": "comp-4", "kind": "line", "distance": 120, "type": "girth-weld" },
+  { "id": "comp-5", "kind": "circumference", "distance": 200, "length": 8, "type": "bend" },
+  { "id": "comp-6", "kind": "line", "distance": 300, "type": "seam" },
+  {
+    "id": "comp-7",
+    "kind": "box",
+    "distance": 350,
+    "length": 4,
+    "angle": 120,
+    "angleSpan": 60,
+    "type": "tee"
+  },
+  { "id": "comp-8", "kind": "circumference", "distance": 420, "length": 6, "type": "reducer" },
+  { "id": "comp-9", "kind": "line", "distance": 500, "type": "weld" },
+  {
+    "id": "comp-10",
+    "kind": "box",
+    "distance": 530,
+    "length": 5,
+    "angle": 200,
+    "angleSpan": 80,
+    "type": "off-take"
+  },
+  { "id": "comp-11", "kind": "circumference", "distance": 620, "length": 4, "type": "sleeve" },
+  { "id": "comp-12", "kind": "line", "distance": 700, "type": "girth-weld" },
+  {
+    "id": "comp-13",
+    "kind": "box",
+    "distance": 740,
+    "length": 6,
+    "angle": 90,
+    "angleSpan": 100,
+    "type": "support"
+  },
+  { "id": "comp-14", "kind": "circumference", "distance": 820, "length": 10, "type": "bend" },
+  { "id": "comp-15", "kind": "line", "distance": 900, "type": "weld" }
+]

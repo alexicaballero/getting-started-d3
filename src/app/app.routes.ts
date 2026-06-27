@@ -44,7 +44,10 @@ export const routes: Routes = [
   },
   {
     path: 'demo',
-    loadComponent: () =>
-      import('./11-demo/pipeline-viewer/pipeline-viewer').then((m) => m.PipelineViewer),
+    loadComponent: () => import('./11-demo/pipeline-viewer-demo').then((m) => m.PipelineViewerDemo),
+  },
+  {
+    path: 'demo-13',
+    loadComponent: () => import('./13-demo/pipeline-viewer-demo').then((m) => m.PipelineViewerDemo),
   },
 ];

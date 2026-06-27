@@ -1,0 +1,31 @@
+<div class="demo-toolbar">
+  <span class="toolbar-label">Legend position</span>
+  <div class="toolbar-buttons" role="group" aria-label="Legend position">
+    @for (pos of legendPositions; track pos) {
+      <button
+        class="pos-btn"
+        [class.active]="legendPosition() === pos"
+        (click)="legendPosition.set(pos)"
+      >
+        {{ pos }}
+      </button>
+    }
+  </div>
+
+  <label class="toolbar-toggle">
+    <input type="checkbox" [checked]="showLegend()" (change)="showLegend.set(!showLegend())" />
+    Show legend
+  </label>
+</div>
+
+<app-pipeline-viewer
+  [anomalies]="anomalies()"
+  [components]="components()"
+  [height]="600"
+  [width]="'100%'"
+  [initialWindow]="50"
+  xLabel="Distancia [m]"
+  yLabel="Circunferencia [°]"
+  [legendPosition]="legendPosition()"
+  [showLegend]="showLegend()"
+/>

@@ -6,6 +6,36 @@
   },
   "newProjectRoot": "projects",
   "projects": {
+    "pipeline-viewer": {
+      "projectType": "library",
+      "schematics": {},
+      "root": "projects/pipeline-viewer",
+      "sourceRoot": "projects/pipeline-viewer/src",
+      "prefix": "pv",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "options": {
+            "project": "projects/pipeline-viewer/ng-package.json"
+          },
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/pipeline-viewer/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/pipeline-viewer/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "tsConfig": "projects/pipeline-viewer/tsconfig.spec.json"
+          }
+        }
+      }
+    },
     "d3-getting-started": {
       "projectType": "application",
       "schematics": {
@@ -29,9 +59,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.scss"
-            ]
+            "styles": ["src/styles.scss"]
           },
           "configurations": {
             "production": {
